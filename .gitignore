@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+*.log
+/data/*.out
+/data/*.log
+/data/*.tmp
+/tmp/
+
+# Kafka Connect generated files
+/connectors/*.status
