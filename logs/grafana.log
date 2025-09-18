@@ -1,400 +1,51 @@
-logger=migrator t=2025-09-18T11:55:24.93492771Z level=info msg="Executing migration" id="add index library_element_connection element_id-kind-connection_id"
-logger=migrator t=2025-09-18T11:55:24.93685705Z level=info msg="Migration successfully executed" id="add index library_element_connection element_id-kind-connection_id" duration=1.929717ms
-logger=migrator t=2025-09-18T11:55:24.950214802Z level=info msg="Executing migration" id="add unique index library_element org_id_uid"
-logger=migrator t=2025-09-18T11:55:24.952872051Z level=info msg="Migration successfully executed" id="add unique index library_element org_id_uid" duration=2.656989ms
-logger=migrator t=2025-09-18T11:55:24.965652742Z level=info msg="Executing migration" id="increase max description length to 2048"
-logger=migrator t=2025-09-18T11:55:24.965720978Z level=info msg="Migration successfully executed" id="increase max description length to 2048" duration=74.955µs
-logger=migrator t=2025-09-18T11:55:24.972086956Z level=info msg="Executing migration" id="alter library_element model to mediumtext"
-logger=migrator t=2025-09-18T11:55:24.972252478Z level=info msg="Migration successfully executed" id="alter library_element model to mediumtext" duration=168.573µs
-logger=migrator t=2025-09-18T11:55:24.982136236Z level=info msg="Executing migration" id="add library_element folder uid"
-logger=migrator t=2025-09-18T11:55:24.989582695Z level=info msg="Migration successfully executed" id="add library_element folder uid" duration=7.439129ms
-logger=migrator t=2025-09-18T11:55:25.001628843Z level=info msg="Executing migration" id="populate library_element folder_uid"
-logger=migrator t=2025-09-18T11:55:25.002181265Z level=info msg="Migration successfully executed" id="populate library_element folder_uid" duration=553.29µs
-logger=migrator t=2025-09-18T11:55:25.023696834Z level=info msg="Executing migration" id="add index library_element org_id-folder_uid-name-kind"
-logger=migrator t=2025-09-18T11:55:25.025767235Z level=info msg="Migration successfully executed" id="add index library_element org_id-folder_uid-name-kind" duration=2.068462ms
-logger=migrator t=2025-09-18T11:55:25.046898278Z level=info msg="Executing migration" id="clone move dashboard alerts to unified alerting"
-logger=migrator t=2025-09-18T11:55:25.047701125Z level=info msg="Migration successfully executed" id="clone move dashboard alerts to unified alerting" duration=803.871µs
-logger=migrator t=2025-09-18T11:55:25.063319879Z level=info msg="Executing migration" id="create data_keys table"
-logger=migrator t=2025-09-18T11:55:25.064678461Z level=info msg="Migration successfully executed" id="create data_keys table" duration=1.35755ms
-logger=migrator t=2025-09-18T11:55:25.073006618Z level=info msg="Executing migration" id="create secrets table"
-logger=migrator t=2025-09-18T11:55:25.075270913Z level=info msg="Migration successfully executed" id="create secrets table" duration=2.265736ms
-logger=migrator t=2025-09-18T11:55:25.098467339Z level=info msg="Executing migration" id="rename data_keys name column to id"
-logger=migrator t=2025-09-18T11:55:25.155085559Z level=info msg="Migration successfully executed" id="rename data_keys name column to id" duration=56.615165ms
-logger=migrator t=2025-09-18T11:55:25.173754407Z level=info msg="Executing migration" id="add name column into data_keys"
-logger=migrator t=2025-09-18T11:55:25.182172577Z level=info msg="Migration successfully executed" id="add name column into data_keys" duration=8.417366ms
-logger=migrator t=2025-09-18T11:55:25.218305119Z level=info msg="Executing migration" id="copy data_keys id column values into name"
-logger=migrator t=2025-09-18T11:55:25.218587981Z level=info msg="Migration successfully executed" id="copy data_keys id column values into name" duration=289.037µs
-logger=migrator t=2025-09-18T11:55:25.228145915Z level=info msg="Executing migration" id="rename data_keys name column to label"
-logger=migrator t=2025-09-18T11:55:25.252240858Z level=info msg="Migration successfully executed" id="rename data_keys name column to label" duration=24.091605ms
-logger=migrator t=2025-09-18T11:55:25.302240766Z level=info msg="Executing migration" id="rename data_keys id column back to name"
-logger=migrator t=2025-09-18T11:55:25.339454769Z level=info msg="Migration successfully executed" id="rename data_keys id column back to name" duration=37.210986ms
-logger=migrator t=2025-09-18T11:55:25.3542726Z level=info msg="Executing migration" id="create kv_store table v1"
-logger=migrator t=2025-09-18T11:55:25.355641083Z level=info msg="Migration successfully executed" id="create kv_store table v1" duration=1.368177ms
-logger=migrator t=2025-09-18T11:55:25.365184621Z level=info msg="Executing migration" id="add index kv_store.org_id-namespace-key"
-logger=migrator t=2025-09-18T11:55:25.366284446Z level=info msg="Migration successfully executed" id="add index kv_store.org_id-namespace-key" duration=1.099057ms
-logger=migrator t=2025-09-18T11:55:25.392858556Z level=info msg="Executing migration" id="update dashboard_uid and panel_id from existing annotations"
-logger=migrator t=2025-09-18T11:55:25.393215366Z level=info msg="Migration successfully executed" id="update dashboard_uid and panel_id from existing annotations" duration=359.613µs
-logger=migrator t=2025-09-18T11:55:25.409776438Z level=info msg="Executing migration" id="create permission table"
-logger=migrator t=2025-09-18T11:55:25.411248344Z level=info msg="Migration successfully executed" id="create permission table" duration=1.472343ms
-logger=migrator t=2025-09-18T11:55:25.448221988Z level=info msg="Executing migration" id="add unique index permission.role_id"
-logger=migrator t=2025-09-18T11:55:25.449958951Z level=info msg="Migration successfully executed" id="add unique index permission.role_id" duration=1.739044ms
-logger=migrator t=2025-09-18T11:55:25.459135525Z level=info msg="Executing migration" id="add unique index role_id_action_scope"
-logger=migrator t=2025-09-18T11:55:25.460596775Z level=info msg="Migration successfully executed" id="add unique index role_id_action_scope" duration=1.461021ms
-logger=migrator t=2025-09-18T11:55:25.476159362Z level=info msg="Executing migration" id="create role table"
-logger=migrator t=2025-09-18T11:55:25.477496699Z level=info msg="Migration successfully executed" id="create role table" duration=1.336699ms
-logger=migrator t=2025-09-18T11:55:25.495171501Z level=info msg="Executing migration" id="add column display_name"
-logger=migrator t=2025-09-18T11:55:25.505821062Z level=info msg="Migration successfully executed" id="add column display_name" duration=10.646617ms
-logger=migrator t=2025-09-18T11:55:25.511509011Z level=info msg="Executing migration" id="add column group_name"
-logger=migrator t=2025-09-18T11:55:25.520338702Z level=info msg="Migration successfully executed" id="add column group_name" duration=8.82592ms
-logger=migrator t=2025-09-18T11:55:25.529331213Z level=info msg="Executing migration" id="add index role.org_id"
-logger=migrator t=2025-09-18T11:55:25.531458522Z level=info msg="Migration successfully executed" id="add index role.org_id" duration=2.137494ms
-logger=migrator t=2025-09-18T11:55:25.541961285Z level=info msg="Executing migration" id="add unique index role_org_id_name"
-logger=migrator t=2025-09-18T11:55:25.543365109Z level=info msg="Migration successfully executed" id="add unique index role_org_id_name" duration=1.403644ms
-logger=migrator t=2025-09-18T11:55:25.557196624Z level=info msg="Executing migration" id="add index role_org_id_uid"
-logger=migrator t=2025-09-18T11:55:25.558949602Z level=info msg="Migration successfully executed" id="add index role_org_id_uid" duration=1.754349ms
-logger=migrator t=2025-09-18T11:55:25.571761486Z level=info msg="Executing migration" id="create team role table"
-logger=migrator t=2025-09-18T11:55:25.573439549Z level=info msg="Migration successfully executed" id="create team role table" duration=1.679416ms
-logger=migrator t=2025-09-18T11:55:25.592418704Z level=info msg="Executing migration" id="add index team_role.org_id"
-logger=migrator t=2025-09-18T11:55:25.594009358Z level=info msg="Migration successfully executed" id="add index team_role.org_id" duration=1.597762ms
-logger=migrator t=2025-09-18T11:55:25.607360489Z level=info msg="Executing migration" id="add unique index team_role_org_id_team_id_role_id"
-logger=migrator t=2025-09-18T11:55:25.608831477Z level=info msg="Migration successfully executed" id="add unique index team_role_org_id_team_id_role_id" duration=1.470899ms
-logger=migrator t=2025-09-18T11:55:25.64026278Z level=info msg="Executing migration" id="add index team_role.team_id"
-logger=migrator t=2025-09-18T11:55:25.643007152Z level=info msg="Migration successfully executed" id="add index team_role.team_id" duration=2.74347ms
-logger=migrator t=2025-09-18T11:55:25.649646948Z level=info msg="Executing migration" id="create user role table"
-logger=migrator t=2025-09-18T11:55:25.650664929Z level=info msg="Migration successfully executed" id="create user role table" duration=1.017478ms
-logger=migrator t=2025-09-18T11:55:25.657076225Z level=info msg="Executing migration" id="add index user_role.org_id"
-logger=migrator t=2025-09-18T11:55:25.659632362Z level=info msg="Migration successfully executed" id="add index user_role.org_id" duration=2.554413ms
-logger=migrator t=2025-09-18T11:55:25.664622619Z level=info msg="Executing migration" id="add unique index user_role_org_id_user_id_role_id"
-logger=migrator t=2025-09-18T11:55:25.666005931Z level=info msg="Migration successfully executed" id="add unique index user_role_org_id_user_id_role_id" duration=1.381302ms
-logger=migrator t=2025-09-18T11:55:25.674167107Z level=info msg="Executing migration" id="add index user_role.user_id"
-logger=migrator t=2025-09-18T11:55:25.675407666Z level=info msg="Migration successfully executed" id="add index user_role.user_id" duration=1.240611ms
-logger=migrator t=2025-09-18T11:55:25.684787895Z level=info msg="Executing migration" id="create builtin role table"
-logger=migrator t=2025-09-18T11:55:25.686184868Z level=info msg="Migration successfully executed" id="create builtin role table" duration=1.396875ms
-logger=migrator t=2025-09-18T11:55:25.699014789Z level=info msg="Executing migration" id="add index builtin_role.role_id"
-logger=migrator t=2025-09-18T11:55:25.701398274Z level=info msg="Migration successfully executed" id="add index builtin_role.role_id" duration=2.38341ms
-logger=migrator t=2025-09-18T11:55:25.774157845Z level=info msg="Executing migration" id="add index builtin_role.name"
-logger=migrator t=2025-09-18T11:55:25.775757745Z level=info msg="Migration successfully executed" id="add index builtin_role.name" duration=1.603224ms
-logger=migrator t=2025-09-18T11:55:25.801119674Z level=info msg="Executing migration" id="Add column org_id to builtin_role table"
-logger=migrator t=2025-09-18T11:55:25.815833492Z level=info msg="Migration successfully executed" id="Add column org_id to builtin_role table" duration=14.712561ms
-logger=migrator t=2025-09-18T11:55:25.831929564Z level=info msg="Executing migration" id="add index builtin_role.org_id"
-logger=migrator t=2025-09-18T11:55:25.836398101Z level=info msg="Migration successfully executed" id="add index builtin_role.org_id" duration=4.468253ms
-logger=migrator t=2025-09-18T11:55:25.852597261Z level=info msg="Executing migration" id="add unique index builtin_role_org_id_role_id_role"
-logger=migrator t=2025-09-18T11:55:25.854405092Z level=info msg="Migration successfully executed" id="add unique index builtin_role_org_id_role_id_role" duration=1.801862ms
-logger=migrator t=2025-09-18T11:55:25.872345631Z level=info msg="Executing migration" id="Remove unique index role_org_id_uid"
-logger=migrator t=2025-09-18T11:55:25.876715356Z level=info msg="Migration successfully executed" id="Remove unique index role_org_id_uid" duration=4.369946ms
-logger=migrator t=2025-09-18T11:55:25.920344635Z level=info msg="Executing migration" id="add unique index role.uid"
-logger=migrator t=2025-09-18T11:55:25.922292197Z level=info msg="Migration successfully executed" id="add unique index role.uid" duration=1.970464ms
-logger=migrator t=2025-09-18T11:55:25.940811776Z level=info msg="Executing migration" id="create seed assignment table"
-logger=migrator t=2025-09-18T11:55:25.941972322Z level=info msg="Migration successfully executed" id="create seed assignment table" duration=1.161051ms
-logger=migrator t=2025-09-18T11:55:25.949495238Z level=info msg="Executing migration" id="add unique index builtin_role_role_name"
-logger=migrator t=2025-09-18T11:55:25.95059957Z level=info msg="Migration successfully executed" id="add unique index builtin_role_role_name" duration=1.10448ms
-logger=migrator t=2025-09-18T11:55:25.956818479Z level=info msg="Executing migration" id="add column hidden to role table"
-logger=migrator t=2025-09-18T11:55:25.962209031Z level=info msg="Migration successfully executed" id="add column hidden to role table" duration=5.389903ms
-logger=migrator t=2025-09-18T11:55:25.978879537Z level=info msg="Executing migration" id="permission kind migration"
-logger=migrator t=2025-09-18T11:55:25.985821881Z level=info msg="Migration successfully executed" id="permission kind migration" duration=6.942179ms
-logger=migrator t=2025-09-18T11:55:26.018604266Z level=info msg="Executing migration" id="permission attribute migration"
-logger=migrator t=2025-09-18T11:55:26.027968605Z level=info msg="Migration successfully executed" id="permission attribute migration" duration=9.362265ms
-logger=migrator t=2025-09-18T11:55:26.045763362Z level=info msg="Executing migration" id="permission identifier migration"
-logger=migrator t=2025-09-18T11:55:26.05464329Z level=info msg="Migration successfully executed" id="permission identifier migration" duration=8.878071ms
-logger=migrator t=2025-09-18T11:55:26.077624702Z level=info msg="Executing migration" id="add permission identifier index"
-logger=migrator t=2025-09-18T11:55:26.08260458Z level=info msg="Migration successfully executed" id="add permission identifier index" duration=4.98121ms
-logger=migrator t=2025-09-18T11:55:26.137864026Z level=info msg="Executing migration" id="add permission action scope role_id index"
-logger=migrator t=2025-09-18T11:55:26.139590283Z level=info msg="Migration successfully executed" id="add permission action scope role_id index" duration=1.726585ms
-logger=migrator t=2025-09-18T11:55:26.154297899Z level=info msg="Executing migration" id="remove permission role_id action scope index"
-logger=migrator t=2025-09-18T11:55:26.155669134Z level=info msg="Migration successfully executed" id="remove permission role_id action scope index" duration=1.371121ms
-logger=migrator t=2025-09-18T11:55:26.226528462Z level=info msg="Executing migration" id="create query_history table v1"
-logger=migrator t=2025-09-18T11:55:26.228597655Z level=info msg="Migration successfully executed" id="create query_history table v1" duration=2.069502ms
-logger=migrator t=2025-09-18T11:55:26.2413021Z level=info msg="Executing migration" id="add index query_history.org_id-created_by-datasource_uid"
-logger=migrator t=2025-09-18T11:55:26.243788905Z level=info msg="Migration successfully executed" id="add index query_history.org_id-created_by-datasource_uid" duration=2.486462ms
-logger=migrator t=2025-09-18T11:55:26.256180813Z level=info msg="Executing migration" id="alter table query_history alter column created_by type to bigint"
-logger=migrator t=2025-09-18T11:55:26.256279212Z level=info msg="Migration successfully executed" id="alter table query_history alter column created_by type to bigint" duration=101.556µs
-logger=migrator t=2025-09-18T11:55:26.263946088Z level=info msg="Executing migration" id="rbac disabled migrator"
-logger=migrator t=2025-09-18T11:55:26.264018055Z level=info msg="Migration successfully executed" id="rbac disabled migrator" duration=75.773µs
-logger=migrator t=2025-09-18T11:55:26.292768056Z level=info msg="Executing migration" id="teams permissions migration"
-logger=migrator t=2025-09-18T11:55:26.293400704Z level=info msg="Migration successfully executed" id="teams permissions migration" duration=636.304µs
-logger=migrator t=2025-09-18T11:55:26.363382274Z level=info msg="Executing migration" id="dashboard permissions"
-logger=migrator t=2025-09-18T11:55:26.364223031Z level=info msg="Migration successfully executed" id="dashboard permissions" duration=856.208µs
-logger=migrator t=2025-09-18T11:55:26.377269524Z level=info msg="Executing migration" id="dashboard permissions uid scopes"
-logger=migrator t=2025-09-18T11:55:26.378143084Z level=info msg="Migration successfully executed" id="dashboard permissions uid scopes" duration=871.36µs
-logger=migrator t=2025-09-18T11:55:26.424083484Z level=info msg="Executing migration" id="drop managed folder create actions"
-logger=migrator t=2025-09-18T11:55:26.424475712Z level=info msg="Migration successfully executed" id="drop managed folder create actions" duration=393.447µs
-logger=migrator t=2025-09-18T11:55:26.442730553Z level=info msg="Executing migration" id="alerting notification permissions"
-logger=migrator t=2025-09-18T11:55:26.443493605Z level=info msg="Migration successfully executed" id="alerting notification permissions" duration=763.517µs
-logger=migrator t=2025-09-18T11:55:26.452256816Z level=info msg="Executing migration" id="create query_history_star table v1"
-logger=migrator t=2025-09-18T11:55:26.453294756Z level=info msg="Migration successfully executed" id="create query_history_star table v1" duration=1.03728ms
-logger=migrator t=2025-09-18T11:55:26.469970718Z level=info msg="Executing migration" id="add index query_history.user_id-query_uid"
-logger=migrator t=2025-09-18T11:55:26.471751133Z level=info msg="Migration successfully executed" id="add index query_history.user_id-query_uid" duration=1.787049ms
-logger=migrator t=2025-09-18T11:55:26.485226969Z level=info msg="Executing migration" id="add column org_id in query_history_star"
-logger=migrator t=2025-09-18T11:55:26.4923227Z level=info msg="Migration successfully executed" id="add column org_id in query_history_star" duration=7.102785ms
-logger=migrator t=2025-09-18T11:55:26.497272053Z level=info msg="Executing migration" id="alter table query_history_star_mig column user_id type to bigint"
-logger=migrator t=2025-09-18T11:55:26.497346347Z level=info msg="Migration successfully executed" id="alter table query_history_star_mig column user_id type to bigint" duration=76.424µs
-logger=migrator t=2025-09-18T11:55:26.502167441Z level=info msg="Executing migration" id="create correlation table v1"
-logger=migrator t=2025-09-18T11:55:26.503398602Z level=info msg="Migration successfully executed" id="create correlation table v1" duration=1.232776ms
-logger=migrator t=2025-09-18T11:55:26.516641891Z level=info msg="Executing migration" id="add index correlations.uid"
-logger=migrator t=2025-09-18T11:55:26.518465586Z level=info msg="Migration successfully executed" id="add index correlations.uid" duration=1.824482ms
-logger=migrator t=2025-09-18T11:55:26.526358037Z level=info msg="Executing migration" id="add index correlations.source_uid"
-logger=migrator t=2025-09-18T11:55:26.528082712Z level=info msg="Migration successfully executed" id="add index correlations.source_uid" duration=1.724806ms
-logger=migrator t=2025-09-18T11:55:26.538405024Z level=info msg="Executing migration" id="add correlation config column"
-logger=migrator t=2025-09-18T11:55:26.548787188Z level=info msg="Migration successfully executed" id="add correlation config column" duration=10.380352ms
-logger=migrator t=2025-09-18T11:55:26.579363524Z level=info msg="Executing migration" id="drop index IDX_correlation_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.583162986Z level=info msg="Migration successfully executed" id="drop index IDX_correlation_uid - v1" duration=3.822355ms
-logger=migrator t=2025-09-18T11:55:26.595234483Z level=info msg="Executing migration" id="drop index IDX_correlation_source_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.597766915Z level=info msg="Migration successfully executed" id="drop index IDX_correlation_source_uid - v1" duration=2.532502ms
-logger=migrator t=2025-09-18T11:55:26.6058956Z level=info msg="Executing migration" id="Rename table correlation to correlation_tmp_qwerty - v1"
-logger=migrator t=2025-09-18T11:55:26.651189051Z level=info msg="Migration successfully executed" id="Rename table correlation to correlation_tmp_qwerty - v1" duration=45.286431ms
-logger=migrator t=2025-09-18T11:55:26.677245681Z level=info msg="Executing migration" id="create correlation v2"
-logger=migrator t=2025-09-18T11:55:26.678842911Z level=info msg="Migration successfully executed" id="create correlation v2" duration=1.595415ms
-logger=migrator t=2025-09-18T11:55:26.714179142Z level=info msg="Executing migration" id="create index IDX_correlation_uid - v2"
-logger=migrator t=2025-09-18T11:55:26.71587243Z level=info msg="Migration successfully executed" id="create index IDX_correlation_uid - v2" duration=1.694437ms
-logger=migrator t=2025-09-18T11:55:26.750283027Z level=info msg="Executing migration" id="create index IDX_correlation_source_uid - v2"
-logger=migrator t=2025-09-18T11:55:26.751988474Z level=info msg="Migration successfully executed" id="create index IDX_correlation_source_uid - v2" duration=1.704996ms
-logger=migrator t=2025-09-18T11:55:26.759369689Z level=info msg="Executing migration" id="create index IDX_correlation_org_id - v2"
-logger=migrator t=2025-09-18T11:55:26.760886778Z level=info msg="Migration successfully executed" id="create index IDX_correlation_org_id - v2" duration=1.512254ms
-logger=migrator t=2025-09-18T11:55:26.782218088Z level=info msg="Executing migration" id="copy correlation v1 to v2"
-logger=migrator t=2025-09-18T11:55:26.783599731Z level=info msg="Migration successfully executed" id="copy correlation v1 to v2" duration=1.410461ms
-logger=migrator t=2025-09-18T11:55:26.795838007Z level=info msg="Executing migration" id="drop correlation_tmp_qwerty"
-logger=migrator t=2025-09-18T11:55:26.797124804Z level=info msg="Migration successfully executed" id="drop correlation_tmp_qwerty" duration=1.294351ms
-logger=migrator t=2025-09-18T11:55:26.826343852Z level=info msg="Executing migration" id="add provisioning column"
-logger=migrator t=2025-09-18T11:55:26.837098386Z level=info msg="Migration successfully executed" id="add provisioning column" duration=10.774642ms
-logger=migrator t=2025-09-18T11:55:26.845305773Z level=info msg="Executing migration" id="create entity_events table"
-logger=migrator t=2025-09-18T11:55:26.848546917Z level=info msg="Migration successfully executed" id="create entity_events table" duration=3.240234ms
-logger=migrator t=2025-09-18T11:55:26.855139787Z level=info msg="Executing migration" id="create dashboard public config v1"
-logger=migrator t=2025-09-18T11:55:26.856453419Z level=info msg="Migration successfully executed" id="create dashboard public config v1" duration=1.312659ms
-logger=migrator t=2025-09-18T11:55:26.867658009Z level=info msg="Executing migration" id="drop index UQE_dashboard_public_config_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.868278272Z level=warn msg="Skipping migration: Already executed, but not recorded in migration log" id="drop index UQE_dashboard_public_config_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.875332692Z level=info msg="Executing migration" id="drop index IDX_dashboard_public_config_org_id_dashboard_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.875942284Z level=warn msg="Skipping migration: Already executed, but not recorded in migration log" id="drop index IDX_dashboard_public_config_org_id_dashboard_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.886339653Z level=info msg="Executing migration" id="Drop old dashboard public config table"
-logger=migrator t=2025-09-18T11:55:26.887470632Z level=info msg="Migration successfully executed" id="Drop old dashboard public config table" duration=1.130189ms
-logger=migrator t=2025-09-18T11:55:26.90684974Z level=info msg="Executing migration" id="recreate dashboard public config v1"
-logger=migrator t=2025-09-18T11:55:26.908603062Z level=info msg="Migration successfully executed" id="recreate dashboard public config v1" duration=1.753846ms
-logger=migrator t=2025-09-18T11:55:26.938250659Z level=info msg="Executing migration" id="create index UQE_dashboard_public_config_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.939729275Z level=info msg="Migration successfully executed" id="create index UQE_dashboard_public_config_uid - v1" duration=1.480336ms
-logger=migrator t=2025-09-18T11:55:26.946625497Z level=info msg="Executing migration" id="create index IDX_dashboard_public_config_org_id_dashboard_uid - v1"
-logger=migrator t=2025-09-18T11:55:26.948181133Z level=info msg="Migration successfully executed" id="create index IDX_dashboard_public_config_org_id_dashboard_uid - v1" duration=1.555449ms
-logger=migrator t=2025-09-18T11:55:26.966923393Z level=info msg="Executing migration" id="drop index UQE_dashboard_public_config_uid - v2"
-logger=migrator t=2025-09-18T11:55:26.968826376Z level=info msg="Migration successfully executed" id="drop index UQE_dashboard_public_config_uid - v2" duration=1.903735ms
-logger=migrator t=2025-09-18T11:55:27.022337493Z level=info msg="Executing migration" id="drop index IDX_dashboard_public_config_org_id_dashboard_uid - v2"
-logger=migrator t=2025-09-18T11:55:27.024325208Z level=info msg="Migration successfully executed" id="drop index IDX_dashboard_public_config_org_id_dashboard_uid - v2" duration=1.989573ms
-logger=migrator t=2025-09-18T11:55:27.034976912Z level=info msg="Executing migration" id="Drop public config table"
-logger=migrator t=2025-09-18T11:55:27.036220029Z level=info msg="Migration successfully executed" id="Drop public config table" duration=1.24369ms
-logger=migrator t=2025-09-18T11:55:27.050077562Z level=info msg="Executing migration" id="Recreate dashboard public config v2"
-logger=migrator t=2025-09-18T11:55:27.051603813Z level=info msg="Migration successfully executed" id="Recreate dashboard public config v2" duration=1.522537ms
-logger=migrator t=2025-09-18T11:55:27.060899487Z level=info msg="Executing migration" id="create index UQE_dashboard_public_config_uid - v2"
-logger=migrator t=2025-09-18T11:55:27.064092293Z level=info msg="Migration successfully executed" id="create index UQE_dashboard_public_config_uid - v2" duration=3.192217ms
-logger=migrator t=2025-09-18T11:55:27.07416154Z level=info msg="Executing migration" id="create index IDX_dashboard_public_config_org_id_dashboard_uid - v2"
-logger=migrator t=2025-09-18T11:55:27.077949858Z level=info msg="Migration successfully executed" id="create index IDX_dashboard_public_config_org_id_dashboard_uid - v2" duration=3.788526ms
-logger=migrator t=2025-09-18T11:55:27.085416752Z level=info msg="Executing migration" id="create index UQE_dashboard_public_config_access_token - v2"
-logger=migrator t=2025-09-18T11:55:27.087819089Z level=info msg="Migration successfully executed" id="create index UQE_dashboard_public_config_access_token - v2" duration=2.40639ms
-logger=migrator t=2025-09-18T11:55:27.098024227Z level=info msg="Executing migration" id="Rename table dashboard_public_config to dashboard_public - v2"
-logger=migrator t=2025-09-18T11:55:27.125403979Z level=info msg="Migration successfully executed" id="Rename table dashboard_public_config to dashboard_public - v2" duration=27.375446ms
-logger=migrator t=2025-09-18T11:55:27.136069997Z level=info msg="Executing migration" id="add annotations_enabled column"
-logger=migrator t=2025-09-18T11:55:27.146196391Z level=info msg="Migration successfully executed" id="add annotations_enabled column" duration=10.124279ms
-logger=migrator t=2025-09-18T11:55:27.178591084Z level=info msg="Executing migration" id="add time_selection_enabled column"
-logger=migrator t=2025-09-18T11:55:27.194844231Z level=info msg="Migration successfully executed" id="add time_selection_enabled column" duration=16.250569ms
-logger=migrator t=2025-09-18T11:55:27.203078094Z level=info msg="Executing migration" id="delete orphaned public dashboards"
-logger=migrator t=2025-09-18T11:55:27.203625181Z level=info msg="Migration successfully executed" id="delete orphaned public dashboards" duration=548.041µs
-logger=migrator t=2025-09-18T11:55:27.216302501Z level=info msg="Executing migration" id="add share column"
-logger=migrator t=2025-09-18T11:55:27.230477089Z level=info msg="Migration successfully executed" id="add share column" duration=14.193122ms
-logger=migrator t=2025-09-18T11:55:27.281445016Z level=info msg="Executing migration" id="backfill empty share column fields with default of public"
-logger=migrator t=2025-09-18T11:55:27.281946572Z level=info msg="Migration successfully executed" id="backfill empty share column fields with default of public" duration=524.342µs
-logger=migrator t=2025-09-18T11:55:27.324193337Z level=info msg="Executing migration" id="create file table"
-logger=migrator t=2025-09-18T11:55:27.325512576Z level=info msg="Migration successfully executed" id="create file table" duration=1.317127ms
-logger=migrator t=2025-09-18T11:55:27.34526639Z level=info msg="Executing migration" id="file table idx: path natural pk"
-logger=migrator t=2025-09-18T11:55:27.346712746Z level=info msg="Migration successfully executed" id="file table idx: path natural pk" duration=1.446538ms
-logger=migrator t=2025-09-18T11:55:27.353365825Z level=info msg="Executing migration" id="file table idx: parent_folder_path_hash fast folder retrieval"
-logger=migrator t=2025-09-18T11:55:27.357145857Z level=info msg="Migration successfully executed" id="file table idx: parent_folder_path_hash fast folder retrieval" duration=3.780854ms
-logger=migrator t=2025-09-18T11:55:27.370509629Z level=info msg="Executing migration" id="create file_meta table"
-logger=migrator t=2025-09-18T11:55:27.371794766Z level=info msg="Migration successfully executed" id="create file_meta table" duration=1.28504ms
-logger=migrator t=2025-09-18T11:55:27.386314993Z level=info msg="Executing migration" id="file table idx: path key"
-logger=migrator t=2025-09-18T11:55:27.387804984Z level=info msg="Migration successfully executed" id="file table idx: path key" duration=1.490672ms
-logger=migrator t=2025-09-18T11:55:27.402667993Z level=info msg="Executing migration" id="set path collation in file table"
-logger=migrator t=2025-09-18T11:55:27.402860372Z level=info msg="Migration successfully executed" id="set path collation in file table" duration=195.447µs
-logger=migrator t=2025-09-18T11:55:27.414612968Z level=info msg="Executing migration" id="migrate contents column to mediumblob for MySQL"
-logger=migrator t=2025-09-18T11:55:27.415209862Z level=info msg="Migration successfully executed" id="migrate contents column to mediumblob for MySQL" duration=602.801µs
-logger=migrator t=2025-09-18T11:55:27.426464914Z level=info msg="Executing migration" id="managed permissions migration"
-logger=migrator t=2025-09-18T11:55:27.427437436Z level=info msg="Migration successfully executed" id="managed permissions migration" duration=973.611µs
-logger=migrator t=2025-09-18T11:55:27.439517365Z level=info msg="Executing migration" id="managed folder permissions alert actions migration"
-logger=migrator t=2025-09-18T11:55:27.439972905Z level=info msg="Migration successfully executed" id="managed folder permissions alert actions migration" duration=455.68µs
-logger=migrator t=2025-09-18T11:55:27.46373344Z level=info msg="Executing migration" id="RBAC action name migrator"
-logger=migrator t=2025-09-18T11:55:27.467154154Z level=info msg="Migration successfully executed" id="RBAC action name migrator" duration=3.442279ms
-logger=migrator t=2025-09-18T11:55:27.479080467Z level=info msg="Executing migration" id="Add UID column to playlist"
-logger=migrator t=2025-09-18T11:55:27.493719626Z level=info msg="Migration successfully executed" id="Add UID column to playlist" duration=14.63814ms
-logger=migrator t=2025-09-18T11:55:27.501407454Z level=info msg="Executing migration" id="Update uid column values in playlist"
-logger=migrator t=2025-09-18T11:55:27.502233674Z level=info msg="Migration successfully executed" id="Update uid column values in playlist" duration=827.022µs
-logger=migrator t=2025-09-18T11:55:27.509798099Z level=info msg="Executing migration" id="Add index for uid in playlist"
-logger=migrator t=2025-09-18T11:55:27.512367251Z level=info msg="Migration successfully executed" id="Add index for uid in playlist" duration=2.568698ms
-logger=migrator t=2025-09-18T11:55:27.517355216Z level=info msg="Executing migration" id="update group index for alert rules"
-logger=migrator t=2025-09-18T11:55:27.51850555Z level=info msg="Migration successfully executed" id="update group index for alert rules" duration=1.152183ms
-logger=migrator t=2025-09-18T11:55:27.526939391Z level=info msg="Executing migration" id="managed folder permissions alert actions repeated migration"
-logger=migrator t=2025-09-18T11:55:27.528460085Z level=info msg="Migration successfully executed" id="managed folder permissions alert actions repeated migration" duration=1.502169ms
-logger=migrator t=2025-09-18T11:55:27.537003231Z level=info msg="Executing migration" id="admin only folder/dashboard permission"
-logger=migrator t=2025-09-18T11:55:27.53906419Z level=info msg="Migration successfully executed" id="admin only folder/dashboard permission" duration=2.060716ms
-logger=migrator t=2025-09-18T11:55:27.54554925Z level=info msg="Executing migration" id="add action column to seed_assignment"
-logger=migrator t=2025-09-18T11:55:27.561485019Z level=info msg="Migration successfully executed" id="add action column to seed_assignment" duration=15.930762ms
-logger=migrator t=2025-09-18T11:55:27.568523164Z level=info msg="Executing migration" id="add scope column to seed_assignment"
-logger=migrator t=2025-09-18T11:55:27.584484977Z level=info msg="Migration successfully executed" id="add scope column to seed_assignment" duration=15.958464ms
-logger=migrator t=2025-09-18T11:55:27.598149688Z level=info msg="Executing migration" id="remove unique index builtin_role_role_name before nullable update"
-logger=migrator t=2025-09-18T11:55:27.599462774Z level=info msg="Migration successfully executed" id="remove unique index builtin_role_role_name before nullable update" duration=1.315005ms
-logger=migrator t=2025-09-18T11:55:27.616266066Z level=info msg="Executing migration" id="update seed_assignment role_name column to nullable"
-logger=migrator t=2025-09-18T11:55:27.73225455Z level=info msg="Migration successfully executed" id="update seed_assignment role_name column to nullable" duration=115.984723ms
-logger=migrator t=2025-09-18T11:55:27.806708147Z level=info msg="Executing migration" id="add unique index builtin_role_name back"
-logger=migrator t=2025-09-18T11:55:27.808469261Z level=info msg="Migration successfully executed" id="add unique index builtin_role_name back" duration=1.762128ms
-logger=migrator t=2025-09-18T11:55:27.825921094Z level=info msg="Executing migration" id="add unique index builtin_role_action_scope"
-logger=migrator t=2025-09-18T11:55:27.827457087Z level=info msg="Migration successfully executed" id="add unique index builtin_role_action_scope" duration=1.536584ms
-logger=migrator t=2025-09-18T11:55:27.835155737Z level=info msg="Executing migration" id="add primary key to seed_assigment"
-logger=migrator t=2025-09-18T11:55:27.885609019Z level=info msg="Migration successfully executed" id="add primary key to seed_assigment" duration=50.450119ms
-logger=migrator t=2025-09-18T11:55:27.897384671Z level=info msg="Executing migration" id="add origin column to seed_assignment"
-logger=migrator t=2025-09-18T11:55:27.911097299Z level=info msg="Migration successfully executed" id="add origin column to seed_assignment" duration=13.710075ms
-logger=migrator t=2025-09-18T11:55:27.93618025Z level=info msg="Executing migration" id="add origin to plugin seed_assignment"
-logger=migrator t=2025-09-18T11:55:27.936749808Z level=info msg="Migration successfully executed" id="add origin to plugin seed_assignment" duration=575.866µs
-logger=migrator t=2025-09-18T11:55:27.942513631Z level=info msg="Executing migration" id="prevent seeding OnCall access"
-logger=migrator t=2025-09-18T11:55:27.942754397Z level=info msg="Migration successfully executed" id="prevent seeding OnCall access" duration=239.105µs
-logger=migrator t=2025-09-18T11:55:27.954831582Z level=info msg="Executing migration" id="managed folder permissions alert actions repeated fixed migration"
-logger=migrator t=2025-09-18T11:55:27.955168984Z level=info msg="Migration successfully executed" id="managed folder permissions alert actions repeated fixed migration" duration=339.668µs
-logger=migrator t=2025-09-18T11:55:27.961517118Z level=info msg="Executing migration" id="managed folder permissions library panel actions migration"
-logger=migrator t=2025-09-18T11:55:27.961971389Z level=info msg="Migration successfully executed" id="managed folder permissions library panel actions migration" duration=455.146µs
-logger=migrator t=2025-09-18T11:55:27.967810054Z level=info msg="Executing migration" id="migrate external alertmanagers to datsourcse"
-logger=migrator t=2025-09-18T11:55:27.968344198Z level=info msg="Migration successfully executed" id="migrate external alertmanagers to datsourcse" duration=535.442µs
-logger=migrator t=2025-09-18T11:55:27.975578533Z level=info msg="Executing migration" id="create folder table"
-logger=migrator t=2025-09-18T11:55:27.976976564Z level=info msg="Migration successfully executed" id="create folder table" duration=1.397693ms
-logger=migrator t=2025-09-18T11:55:28.001663224Z level=info msg="Executing migration" id="Add index for parent_uid"
-logger=migrator t=2025-09-18T11:55:28.003753449Z level=info msg="Migration successfully executed" id="Add index for parent_uid" duration=2.08857ms
-logger=migrator t=2025-09-18T11:55:28.021508914Z level=info msg="Executing migration" id="Add unique index for folder.uid and folder.org_id"
-logger=migrator t=2025-09-18T11:55:28.02341493Z level=info msg="Migration successfully executed" id="Add unique index for folder.uid and folder.org_id" duration=1.906376ms
-logger=migrator t=2025-09-18T11:55:28.030353994Z level=info msg="Executing migration" id="Update folder title length"
-logger=migrator t=2025-09-18T11:55:28.030545956Z level=info msg="Migration successfully executed" id="Update folder title length" duration=193.8µs
-logger=migrator t=2025-09-18T11:55:28.03817821Z level=info msg="Executing migration" id="Add unique index for folder.title and folder.parent_uid"
-logger=migrator t=2025-09-18T11:55:28.040012183Z level=info msg="Migration successfully executed" id="Add unique index for folder.title and folder.parent_uid" duration=1.830306ms
-logger=migrator t=2025-09-18T11:55:28.048303027Z level=info msg="Executing migration" id="Remove unique index for folder.title and folder.parent_uid"
-logger=migrator t=2025-09-18T11:55:28.049825933Z level=info msg="Migration successfully executed" id="Remove unique index for folder.title and folder.parent_uid" duration=1.522827ms
-logger=migrator t=2025-09-18T11:55:28.062726181Z level=info msg="Executing migration" id="Add unique index for title, parent_uid, and org_id"
-logger=migrator t=2025-09-18T11:55:28.064676846Z level=info msg="Migration successfully executed" id="Add unique index for title, parent_uid, and org_id" duration=1.948792ms
-logger=migrator t=2025-09-18T11:55:28.088990737Z level=info msg="Executing migration" id="Sync dashboard and folder table"
-logger=migrator t=2025-09-18T11:55:28.090135187Z level=info msg="Migration successfully executed" id="Sync dashboard and folder table" duration=1.144426ms
-logger=migrator t=2025-09-18T11:55:28.096578242Z level=info msg="Executing migration" id="Remove ghost folders from the folder table"
-logger=migrator t=2025-09-18T11:55:28.096903882Z level=info msg="Migration successfully executed" id="Remove ghost folders from the folder table" duration=326.565µs
-logger=migrator t=2025-09-18T11:55:28.104070778Z level=info msg="Executing migration" id="Remove unique index UQE_folder_uid_org_id"
-logger=migrator t=2025-09-18T11:55:28.105434085Z level=info msg="Migration successfully executed" id="Remove unique index UQE_folder_uid_org_id" duration=1.362814ms
-logger=migrator t=2025-09-18T11:55:28.1243772Z level=info msg="Executing migration" id="Add unique index UQE_folder_org_id_uid"
-logger=migrator t=2025-09-18T11:55:28.125945765Z level=info msg="Migration successfully executed" id="Add unique index UQE_folder_org_id_uid" duration=1.568368ms
-logger=migrator t=2025-09-18T11:55:28.131879038Z level=info msg="Executing migration" id="Remove unique index UQE_folder_title_parent_uid_org_id"
-logger=migrator t=2025-09-18T11:55:28.132839087Z level=info msg="Migration successfully executed" id="Remove unique index UQE_folder_title_parent_uid_org_id" duration=957.565µs
-logger=migrator t=2025-09-18T11:55:28.140304764Z level=info msg="Executing migration" id="Add unique index UQE_folder_org_id_parent_uid_title"
-logger=migrator t=2025-09-18T11:55:28.141449848Z level=info msg="Migration successfully executed" id="Add unique index UQE_folder_org_id_parent_uid_title" duration=1.145683ms
-logger=migrator t=2025-09-18T11:55:28.241825233Z level=info msg="Executing migration" id="Remove index IDX_folder_parent_uid_org_id"
-logger=migrator t=2025-09-18T11:55:28.243355279Z level=info msg="Migration successfully executed" id="Remove index IDX_folder_parent_uid_org_id" duration=1.531024ms
-logger=migrator t=2025-09-18T11:55:28.251599087Z level=info msg="Executing migration" id="create anon_device table"
-logger=migrator t=2025-09-18T11:55:28.252535016Z level=info msg="Migration successfully executed" id="create anon_device table" duration=936.003µs
-logger=migrator t=2025-09-18T11:55:28.290546243Z level=info msg="Executing migration" id="add unique index anon_device.device_id"
-logger=migrator t=2025-09-18T11:55:28.292245849Z level=info msg="Migration successfully executed" id="add unique index anon_device.device_id" duration=1.700571ms
-logger=migrator t=2025-09-18T11:55:28.367639204Z level=info msg="Executing migration" id="add index anon_device.updated_at"
-logger=migrator t=2025-09-18T11:55:28.369308758Z level=info msg="Migration successfully executed" id="add index anon_device.updated_at" duration=1.6705ms
-logger=migrator t=2025-09-18T11:55:28.393616033Z level=info msg="Executing migration" id="create signing_key table"
-logger=migrator t=2025-09-18T11:55:28.394875712Z level=info msg="Migration successfully executed" id="create signing_key table" duration=1.259768ms
-logger=migrator t=2025-09-18T11:55:28.401068199Z level=info msg="Executing migration" id="add unique index signing_key.key_id"
-logger=migrator t=2025-09-18T11:55:28.402077963Z level=info msg="Migration successfully executed" id="add unique index signing_key.key_id" duration=1.009686ms
-logger=migrator t=2025-09-18T11:55:28.408206998Z level=info msg="Executing migration" id="set legacy alert migration status in kvstore"
-logger=migrator t=2025-09-18T11:55:28.409287831Z level=info msg="Migration successfully executed" id="set legacy alert migration status in kvstore" duration=1.081682ms
-logger=migrator t=2025-09-18T11:55:28.433867935Z level=info msg="Executing migration" id="migrate record of created folders during legacy migration to kvstore"
-logger=migrator t=2025-09-18T11:55:28.434334674Z level=info msg="Migration successfully executed" id="migrate record of created folders during legacy migration to kvstore" duration=470.213µs
-logger=migrator t=2025-09-18T11:55:28.452124602Z level=info msg="Executing migration" id="Add folder_uid for dashboard"
-logger=migrator t=2025-09-18T11:55:28.460203709Z level=info msg="Migration successfully executed" id="Add folder_uid for dashboard" duration=8.082009ms
-logger=migrator t=2025-09-18T11:55:28.47810076Z level=info msg="Executing migration" id="Populate dashboard folder_uid column"
-logger=migrator t=2025-09-18T11:55:28.479099749Z level=info msg="Migration successfully executed" id="Populate dashboard folder_uid column" duration=1.001721ms
-logger=migrator t=2025-09-18T11:55:28.513974643Z level=info msg="Executing migration" id="Add unique index for dashboard_org_id_folder_uid_title"
-logger=migrator t=2025-09-18T11:55:28.514018539Z level=info msg="Migration successfully executed" id="Add unique index for dashboard_org_id_folder_uid_title" duration=48.872µs
-logger=migrator t=2025-09-18T11:55:28.524126104Z level=info msg="Executing migration" id="Delete unique index for dashboard_org_id_folder_id_title"
-logger=migrator t=2025-09-18T11:55:28.525292064Z level=info msg="Migration successfully executed" id="Delete unique index for dashboard_org_id_folder_id_title" duration=1.168274ms
-logger=migrator t=2025-09-18T11:55:28.544526156Z level=info msg="Executing migration" id="Delete unique index for dashboard_org_id_folder_uid_title"
-logger=migrator t=2025-09-18T11:55:28.54456665Z level=info msg="Migration successfully executed" id="Delete unique index for dashboard_org_id_folder_uid_title" duration=45.078µs
-logger=migrator t=2025-09-18T11:55:28.561763481Z level=info msg="Executing migration" id="Add unique index for dashboard_org_id_folder_uid_title_is_folder"
-logger=migrator t=2025-09-18T11:55:28.563533284Z level=info msg="Migration successfully executed" id="Add unique index for dashboard_org_id_folder_uid_title_is_folder" duration=1.768692ms
-logger=migrator t=2025-09-18T11:55:28.579859911Z level=info msg="Executing migration" id="Restore index for dashboard_org_id_folder_id_title"
-logger=migrator t=2025-09-18T11:55:28.581371212Z level=info msg="Migration successfully executed" id="Restore index for dashboard_org_id_folder_id_title" duration=1.514433ms
-logger=migrator t=2025-09-18T11:55:28.594366484Z level=info msg="Executing migration" id="create sso_setting table"
-logger=migrator t=2025-09-18T11:55:28.595698712Z level=info msg="Migration successfully executed" id="create sso_setting table" duration=1.332602ms
-logger=migrator t=2025-09-18T11:55:28.60269849Z level=info msg="Executing migration" id="copy kvstore migration status to each org"
-logger=migrator t=2025-09-18T11:55:28.603537097Z level=info msg="Migration successfully executed" id="copy kvstore migration status to each org" duration=840.849µs
-logger=migrator t=2025-09-18T11:55:28.616437827Z level=info msg="Executing migration" id="add back entry for orgid=0 migrated status"
-logger=migrator t=2025-09-18T11:55:28.616781391Z level=info msg="Migration successfully executed" id="add back entry for orgid=0 migrated status" duration=346.191µs
-logger=migrator t=2025-09-18T11:55:28.626846717Z level=info msg="Executing migration" id="alter kv_store.value to longtext"
-logger=migrator t=2025-09-18T11:55:28.626976454Z level=info msg="Migration successfully executed" id="alter kv_store.value to longtext" duration=133.626µs
-logger=migrator t=2025-09-18T11:55:28.636389872Z level=info msg="Executing migration" id="add notification_settings column to alert_rule table"
-logger=migrator t=2025-09-18T11:55:28.642701536Z level=info msg="Migration successfully executed" id="add notification_settings column to alert_rule table" duration=6.315744ms
-logger=migrator t=2025-09-18T11:55:28.650165957Z level=info msg="Executing migration" id="add notification_settings column to alert_rule_version table"
-logger=migrator t=2025-09-18T11:55:28.656122939Z level=info msg="Migration successfully executed" id="add notification_settings column to alert_rule_version table" duration=5.956372ms
-logger=migrator t=2025-09-18T11:55:28.676613694Z level=info msg="Executing migration" id="removing scope from alert.instances:read action migration"
-logger=migrator t=2025-09-18T11:55:28.677193985Z level=info msg="Migration successfully executed" id="removing scope from alert.instances:read action migration" duration=625.563µs
-logger=migrator t=2025-09-18T11:55:28.691608742Z level=info msg="migrations completed" performed=551 skipped=0 duration=20.839972802s
-logger=sqlstore t=2025-09-18T11:55:28.700350838Z level=info msg="Created default admin" user=admin
-logger=sqlstore t=2025-09-18T11:55:28.700699822Z level=info msg="Created default organization"
-logger=secrets t=2025-09-18T11:55:28.707777055Z level=info msg="Envelope encryption state" enabled=true currentprovider=secretKey.v1
-logger=plugin.store t=2025-09-18T11:55:28.724521225Z level=info msg="Loading plugins..."
-logger=local.finder t=2025-09-18T11:55:28.842833392Z level=warn msg="Skipping finding plugins as directory does not exist" path=/usr/share/grafana/plugins-bundled
-logger=plugin.store t=2025-09-18T11:55:28.842868084Z level=info msg="Plugins loaded" count=55 duration=118.348596ms
-logger=query_data t=2025-09-18T11:55:28.845478717Z level=info msg="Query Service initialization"
-logger=live.push_http t=2025-09-18T11:55:28.848792598Z level=info msg="Live Push Gateway initialization"
-logger=ngalert.migration t=2025-09-18T11:55:28.865081666Z level=info msg=Starting
-logger=ngalert.migration t=2025-09-18T11:55:28.86566871Z level=info msg="Applying transition" currentType=Legacy desiredType=UnifiedAlerting cleanOnDowngrade=false cleanOnUpgrade=false
-logger=ngalert.migration orgID=1 t=2025-09-18T11:55:28.86617666Z level=info msg="Migrating alerts for organisation"
-logger=ngalert.migration orgID=1 t=2025-09-18T11:55:28.866887052Z level=info msg="Alerts found to migrate" alerts=0
-logger=ngalert.migration t=2025-09-18T11:55:28.86865948Z level=info msg="Completed alerting migration"
-logger=ngalert.state.manager t=2025-09-18T11:55:28.92066799Z level=info msg="Running in alternative execution of Error/NoData mode"
-logger=infra.usagestats.collector t=2025-09-18T11:55:28.923171015Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
-logger=provisioning.datasources t=2025-09-18T11:55:28.925135629Z level=info msg="inserting datasource from configuration" name=Prometheus uid=PBFA97CFB590B2093
-logger=provisioning.alerting t=2025-09-18T11:55:28.945377822Z level=info msg="starting to provision alerting"
-logger=provisioning.alerting t=2025-09-18T11:55:28.945405253Z level=info msg="finished to provision alerting"
-logger=grafanaStorageLogger t=2025-09-18T11:55:28.946970348Z level=info msg="Storage starting"
-logger=ngalert.state.manager t=2025-09-18T11:55:28.947167407Z level=info msg="Warming state cache for startup"
-logger=ngalert.state.manager t=2025-09-18T11:55:28.947419625Z level=info msg="State cache has been initialized" states=0 duration=249.295µs
-logger=ngalert.multiorg.alertmanager t=2025-09-18T11:55:28.948996366Z level=info msg="Starting MultiOrg Alertmanager"
-logger=ngalert.scheduler t=2025-09-18T11:55:28.949042173Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=1
-logger=ticker t=2025-09-18T11:55:28.949132542Z level=info msg=starting first_tick=2025-09-18T11:55:30Z
-logger=http.server t=2025-09-18T11:55:28.956476207Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
-logger=sqlstore.transactions t=2025-09-18T11:55:28.958388272Z level=info msg="Database locked, sleeping then retrying" error="database is locked" retry=0 code="database is locked"
-logger=provisioning.dashboard t=2025-09-18T11:55:29.159018488Z level=info msg="starting to provision dashboards"
-logger=provisioning.dashboard t=2025-09-18T11:55:29.220138136Z level=info msg="finished to provision dashboards"
-logger=grafana.update.checker t=2025-09-18T11:55:29.282217233Z level=info msg="Update check succeeded" duration=336.676371ms
-logger=plugins.update.checker t=2025-09-18T11:55:29.298070597Z level=info msg="Update check succeeded" duration=351.858386ms
-logger=grafana-apiserver t=2025-09-18T11:55:29.74200921Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
-logger=grafana-apiserver t=2025-09-18T11:55:29.742651933Z level=info msg="Adding GroupVersion featuretoggle.grafana.app v0alpha1 to ResourceManager"
-logger=infra.usagestats t=2025-09-18T11:56:23.950995255Z level=info msg="Usage stats are ready to report"
-logger=cleanup t=2025-09-18T12:05:28.971207041Z level=info msg="Completed cleanup jobs" duration=23.517188ms
-logger=sqlstore.transactions t=2025-09-18T12:05:28.975148576Z level=info msg="Database locked, sleeping then retrying" error="database is locked" retry=0 code="database is locked"
-logger=plugins.update.checker t=2025-09-18T12:05:29.402979493Z level=info msg="Update check succeeded" duration=103.770438ms
-logger=sqlstore.transactions t=2025-09-18T12:10:28.907038089Z level=info msg="Database locked, sleeping then retrying" error="database is locked" retry=0 code="database is locked"
-logger=cleanup t=2025-09-18T12:15:28.988314821Z level=info msg="Completed cleanup jobs" duration=40.60074ms
-logger=plugins.update.checker t=2025-09-18T12:15:29.402436367Z level=info msg="Update check succeeded" duration=103.998605ms
-logger=cleanup t=2025-09-18T12:25:28.998260969Z level=info msg="Completed cleanup jobs" duration=50.369835ms
-logger=plugins.update.checker t=2025-09-18T12:25:29.431473501Z level=info msg="Update check succeeded" duration=132.058836ms
-logger=infra.usagestats t=2025-09-18T12:26:24.02266517Z level=info msg="Usage stats are ready to report"
-logger=cleanup t=2025-09-18T12:35:28.96955907Z level=info msg="Completed cleanup jobs" duration=21.754938ms
-logger=plugins.update.checker t=2025-09-18T12:35:29.416354431Z level=info msg="Update check succeeded" duration=117.681692ms
-logger=cleanup t=2025-09-18T12:45:28.984241024Z level=info msg="Completed cleanup jobs" duration=36.504192ms
-logger=plugins.update.checker t=2025-09-18T12:45:29.412293923Z level=info msg="Update check succeeded" duration=113.751215ms
-logger=cleanup t=2025-09-18T12:55:28.996142981Z level=info msg="Completed cleanup jobs" duration=48.52046ms
-logger=plugins.update.checker t=2025-09-18T12:55:29.426496724Z level=info msg="Update check succeeded" duration=127.406318ms
-logger=infra.usagestats t=2025-09-18T12:56:23.969367909Z level=info msg="Usage stats are ready to report"
-logger=context userId=0 orgId=0 uname= t=2025-09-18T12:57:01.235765802Z level=info msg="Request Completed" method=GET path=/.git/config status=302 remote_addr=179.43.159.227 time_ms=3 duration=3.378766ms size=29 referer= handler=notfound status_source=server
-logger=cleanup t=2025-09-18T13:05:28.970468535Z level=info msg="Completed cleanup jobs" duration=22.63231ms
-logger=plugins.update.checker t=2025-09-18T13:05:29.41226863Z level=info msg="Update check succeeded" duration=113.073971ms
-logger=cleanup t=2025-09-18T13:15:28.972245427Z level=info msg="Completed cleanup jobs" duration=24.421497ms
-logger=plugins.update.checker t=2025-09-18T13:15:29.415103679Z level=info msg="Update check succeeded" duration=116.051078ms
-logger=cleanup t=2025-09-18T13:25:29.016828957Z level=info msg="Completed cleanup jobs" duration=68.639381ms
-logger=plugins.update.checker t=2025-09-18T13:25:29.422447561Z level=info msg="Update check succeeded" duration=123.661023ms
-logger=infra.usagestats t=2025-09-18T13:26:23.96758982Z level=info msg="Usage stats are ready to report"
-logger=context userId=0 orgId=0 uname= t=2025-09-18T13:26:38.098332361Z level=info msg="Request Completed" method=GET path=/ status=302 remote_addr=20.168.122.83 time_ms=0 duration=109.896µs size=29 referer= handler=/ status_source=server
-logger=context userId=0 orgId=0 uname= t=2025-09-18T13:33:15.80251857Z level=info msg="Request Completed" method=GET path=/ status=302 remote_addr=188.227.119.2 time_ms=0 duration=105.672µs size=29 referer= handler=/ status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:33:36.112883383Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=188.227.119.2 time_ms=2 duration=2.060729ms size=0 referer= handler=/api/live/ws status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:33:42.92663393Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=922.463µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:33:42.947297932Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=886.849µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=live t=2025-09-18T13:34:58.585873251Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/eeyg2fcr3yolca address=grafana/dashboard/uid/eeyg2fcr3yolca
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:18.417331095Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=879.424µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:18.438413458Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=898.682µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:23.450877172Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=1 duration=1.014065ms size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:23.472022279Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=1 duration=1.001484ms size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:27.679083959Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=980.152µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:35:27.69676229Z level=info msg="Request Completed" method=GET path=/api/plugins/grafana-llm-app/settings status=404 remote_addr=188.227.119.2 time_ms=0 duration=809.242µs size=64 referer=http://51.250.103.177:3000/explore handler=/api/plugins/:pluginId/settings status_source=server
-logger=cleanup t=2025-09-18T13:35:29.014703266Z level=info msg="Completed cleanup jobs" duration=66.879264ms
-logger=plugins.update.checker t=2025-09-18T13:35:29.428492868Z level=info msg="Update check succeeded" duration=129.247223ms
+== grafana ==
+logger=settings t=2025-09-18T13:57:10.702138849Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+logger=settings t=2025-09-18T13:57:10.702157773Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+logger=settings t=2025-09-18T13:57:10.702164573Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+logger=settings t=2025-09-18T13:57:10.70217038Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+logger=settings t=2025-09-18T13:57:10.702177832Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+logger=settings t=2025-09-18T13:57:10.702192218Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+logger=settings t=2025-09-18T13:57:10.702198235Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+logger=settings t=2025-09-18T13:57:10.702203644Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+logger=settings t=2025-09-18T13:57:10.702209267Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+logger=settings t=2025-09-18T13:57:10.702214577Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+logger=settings t=2025-09-18T13:57:10.702224176Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+logger=settings t=2025-09-18T13:57:10.70223019Z level=info msg="Config overridden from Environment variable" var="GF_SECURITY_ADMIN_PASSWORD=*********"
+logger=settings t=2025-09-18T13:57:10.702235954Z level=info msg=Target target=[all]
+logger=settings t=2025-09-18T13:57:10.702248913Z level=info msg="Path Home" path=/usr/share/grafana
+logger=settings t=2025-09-18T13:57:10.702257711Z level=info msg="Path Data" path=/var/lib/grafana
+logger=settings t=2025-09-18T13:57:10.702263263Z level=info msg="Path Logs" path=/var/log/grafana
+logger=settings t=2025-09-18T13:57:10.702268461Z level=info msg="Path Plugins" path=/var/lib/grafana/plugins
+logger=settings t=2025-09-18T13:57:10.702273488Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+logger=settings t=2025-09-18T13:57:10.702278902Z level=info msg="App mode production"
+logger=sqlstore t=2025-09-18T13:57:10.702837603Z level=info msg="Connecting to DB" dbtype=sqlite3
+logger=migrator t=2025-09-18T13:57:10.996133116Z level=info msg="Starting DB migrations"
+logger=migrator t=2025-09-18T13:57:11.437290969Z level=info msg="migrations completed" performed=0 skipped=551 duration=666.502µs
+logger=secrets t=2025-09-18T13:57:11.439763419Z level=info msg="Envelope encryption state" enabled=true currentprovider=secretKey.v1
+logger=plugin.store t=2025-09-18T13:57:11.930450921Z level=info msg="Loading plugins..."
+logger=local.finder t=2025-09-18T13:57:12.397157448Z level=warn msg="Skipping finding plugins as directory does not exist" path=/usr/share/grafana/plugins-bundled
+logger=plugin.store t=2025-09-18T13:57:12.397192759Z level=info msg="Plugins loaded" count=55 duration=466.74792ms
+logger=query_data t=2025-09-18T13:57:12.433964184Z level=info msg="Query Service initialization"
+logger=live.push_http t=2025-09-18T13:57:12.437527011Z level=info msg="Live Push Gateway initialization"
+logger=ngalert.migration t=2025-09-18T13:57:12.465777023Z level=info msg=Starting
+logger=ngalert.state.manager t=2025-09-18T13:57:12.491649815Z level=info msg="Running in alternative execution of Error/NoData mode"
+logger=infra.usagestats.collector t=2025-09-18T13:57:12.506500752Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+logger=provisioning.alerting t=2025-09-18T13:57:12.525288981Z level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2025-09-18T13:57:12.525316234Z level=info msg="finished to provision alerting"
+logger=provisioning.dashboard t=2025-09-18T13:57:12.526775524Z level=info msg="starting to provision dashboards"
+logger=http.server t=2025-09-18T13:57:12.531319128Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=ngalert.state.manager t=2025-09-18T13:57:12.531413771Z level=info msg="Warming state cache for startup"
+logger=ngalert.multiorg.alertmanager t=2025-09-18T13:57:12.537181272Z level=info msg="Starting MultiOrg Alertmanager"
+logger=grafanaStorageLogger t=2025-09-18T13:57:12.53776979Z level=info msg="Storage starting"
+logger=provisioning.dashboard t=2025-09-18T13:57:12.558701568Z level=info msg="finished to provision dashboards"
+logger=ngalert.state.manager t=2025-09-18T13:57:12.561683194Z level=info msg="State cache has been initialized" states=0 duration=30.266741ms
+logger=ngalert.scheduler t=2025-09-18T13:57:12.561729342Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=1
+logger=ticker t=2025-09-18T13:57:12.561768451Z level=info msg=starting first_tick=2025-09-18T13:57:20Z
+logger=grafana.update.checker t=2025-09-18T13:57:12.92739522Z level=info msg="Update check succeeded" duration=391.325946ms
+logger=plugins.update.checker t=2025-09-18T13:57:12.928476139Z level=info msg="Update check succeeded" duration=391.755939ms
+logger=grafana-apiserver t=2025-09-18T13:57:12.945351441Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-09-18T13:57:12.945969458Z level=info msg="Adding GroupVersion featuretoggle.grafana.app v0alpha1 to ResourceManager"
+logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:57:13.61994447Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=188.227.119.2 time_ms=614 duration=614.091ms size=0 referer= handler=/api/live/ws status_source=server
+logger=context userId=1 orgId=1 uname=admin t=2025-09-18T13:57:13.752785128Z level=info msg="Request Completed" method=GET path=/api/live/ws status=-1 remote_addr=188.227.119.2 time_ms=80 duration=80.802587ms size=0 referer= handler=/api/live/ws status_source=server
+logger=live t=2025-09-18T13:57:13.770997942Z level=info msg="Initialized channel handler" channel=grafana/dashboard/uid/eeyg2fcr3yolca address=grafana/dashboard/uid/eeyg2fcr3yolca
+logger=infra.usagestats t=2025-09-18T13:57:55.541753687Z level=info msg="Usage stats are ready to report"

@@ -5,7 +5,7 @@
       "type": "graph",
       "title": "Messages In Per Sec (by topic)",
       "targets": [{
-        "expr": "kafka_broker_topic_MessagesIn_per_sec",
+        "expr": "kafka_broker_topic_messages_in_per_sec",
         "legendFormat": "{{topic}}"
       }]
     },

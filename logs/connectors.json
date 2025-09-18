@@ -1,1 +1,4 @@
-["mm2-primary-to-secondary","allowed-products-file-sink"]
+[
+  "mm2-primary-to-secondary",
+  "allowed-products-file-sink"
+]

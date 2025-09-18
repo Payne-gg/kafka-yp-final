@@ -1,18 +1,21 @@
 lowercaseOutputName: true
 lowercaseOutputLabelNames: true
 rules:
-  - pattern: 'kafka.server<type=BrokerTopicMetrics, name=(.+)PerSec, topic=(.+)><>OneMinuteRate'
-    name: kafka_broker_topic_$1_per_sec
-    labels:
-      topic: "$2"
+  - pattern: 'kafka.server<type=BrokerTopicMetrics, name=MessagesInPerSec><>OneMinuteRate'
+    name: kafka_broker_messages_in_per_sec
     type: GAUGE
-  - pattern: 'kafka.server<type=ReplicaManager, name=(.+)>'
-    name: kafka_replica_manager_$1
+  - pattern: 'kafka.server<type=BrokerTopicMetrics, name=MessagesInPerSec, topic=(.+)><>OneMinuteRate'
+    name: kafka_broker_topic_messages_in_per_sec
+    labels:
+      topic: "$1"
     type: GAUGE
   - pattern: 'kafka.network<type=RequestMetrics, name=RequestsPerSec, request=(.+)><>OneMinuteRate'
     name: kafka_network_requests_per_sec
     labels:
       request: "$1"
+    type: GAUGE
+  - pattern: 'kafka.server<type=ReplicaManager, name=(.+)>'
+    name: kafka_replica_manager_$1
     type: GAUGE
   - pattern: 'java.lang<type=Memory><HeapMemoryUsage>(\w+)'
     name: jvm_memory_heap_$1
