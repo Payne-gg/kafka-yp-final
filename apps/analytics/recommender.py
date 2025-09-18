@@ -28,6 +28,7 @@ if SECURITY_PROTOCOL == "SASL_SSL":
 producer_conf = {
     "bootstrap.servers": BOOTSTRAP,
     "security.protocol": SECURITY_PROTOCOL,
+    "compression.type": "lz4",
 }
 producer_conf.update({k: v for k, v in consumer_conf.items() if k.startswith("ssl.") or k.startswith("sasl.")})
 

@@ -1,3 +1,1 @@
-%6|1758203372.821|FAIL|rdkafka#producer-3| [thrd:localhost:29092/bootstrap]: localhost:29092/1: Disconnected (after 5100212ms in state UP)
-%6|1758203372.822|FAIL|rdkafka#producer-3| [thrd:localhost:29092/bootstrap]: localhost:29092/1: Disconnected while requesting ApiVersion: might be caused by incorrect security.protocol configuration (connecting to a SSL listener?) or broker version is < 0.10 (see api.version.request) (after 0ms in state APIVERSION_QUERY)
-%6|1758203372.940|FAIL|rdkafka#producer-3| [thrd:localhost:29092/bootstrap]: localhost:29092/1: Disconnected while requesting ApiVersion: might be caused by incorrect security.protocol configuration (connecting to a SSL listener?) or broker version is < 0.10 (see api.version.request) (after 0ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+=== 2025-09-18T14:46:25+00:00 ===

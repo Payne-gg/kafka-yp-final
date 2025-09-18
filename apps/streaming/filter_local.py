@@ -29,7 +29,7 @@ KAFKA_CONF_C = {
     "ssl.ca.location": CA_PATH,
 }
 KAFKA_CONF_P_PRIMARY = {k: v for k, v in KAFKA_CONF_C.items() if k not in {"group.id", "auto.offset.reset"}}
-KAFKA_CONF_P_SECONDARY = {"bootstrap.servers": BOOTSTRAP_SECONDARY}
+KAFKA_CONF_P_SECONDARY = {"bootstrap.servers": BOOTSTRAP_SECONDARY, "security.protocol": "PLAINTEXT", "compression.type": "lz4"}
 
 
 def load_banlist() -> Set[str]:
