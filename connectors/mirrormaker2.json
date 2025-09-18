@@ -1,0 +1,29 @@
+{
+  "name": "mm2-primary-to-secondary",
+  "config": {
+    "connector.class": "org.apache.kafka.connect.mirror.MirrorSourceConnector",
+    "tasks.max": "1",
+    "source.cluster.alias": "primary",
+    "target.cluster.alias": "secondary",
+    "topics": "shop-products,client-requests,allowed-products,blocked-products,recommendations,banned-products",
+    "replication.factor": "1",
+    "primary.bootstrap.servers": "rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091",
+    "secondary.bootstrap.servers": "kafka-secondary:9092",
+    "refresh.topics.enabled": "true",
+    "refresh.topics.interval.seconds": "60",
+    "emit.checkpoints.enabled": "false",
+    "replication.policy.class": "org.apache.kafka.connect.mirror.IdentityReplicationPolicy",
+    "key.converter": "org.apache.kafka.connect.storage.StringConverter",
+    "value.converter": "org.apache.kafka.connect.storage.StringConverter",
+    "producer.security.protocol": "SASL_SSL",
+    "producer.sasl.mechanism": "SCRAM-SHA-512",
+    "producer.sasl.jaas.config": "org.apache.kafka.common.security.scram.ScramLoginModule required username=\"stream-processor\" password=\"stream123!\";",
+    "producer.ssl.truststore.location": "/opt/kafka/config/truststore.jks",
+    "producer.ssl.truststore.password": "changeit",
+    "consumer.security.protocol": "SASL_SSL",
+    "consumer.sasl.mechanism": "SCRAM-SHA-512",
+    "consumer.sasl.jaas.config": "org.apache.kafka.common.security.scram.ScramLoginModule required username=\"stream-processor\" password=\"stream123!\";",
+    "consumer.ssl.truststore.location": "/opt/kafka/config/truststore.jks",
+    "consumer.ssl.truststore.password": "changeit"
+  }
+}

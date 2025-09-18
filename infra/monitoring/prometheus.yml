@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'kafka-secondary'
+    static_configs:
+      - targets: ['kafka-secondary:9404']
+  - job_name: 'kafka-connect'
+    static_configs:
+      - targets: ['connect:9405']

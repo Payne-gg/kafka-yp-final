@@ -1,0 +1,23 @@
+{
+  "name": "mm2-primary-to-secondary",
+  "config": {
+    "connector.class": "org.apache.kafka.connect.mirror.MirrorSourceConnector",
+    "tasks.max": "1",
+    "topics": "shop-products,allowed-products,blocked-products,client-requests,recommendations,banned-products",
+    "source.cluster.alias": "primary",
+    "target.cluster.alias": "secondary",
+
+    "source.cluster.bootstrap.servers": "rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091",
+    "target.cluster.bootstrap.servers": "kafka-secondary:9092",
+
+    "replication.policy.class": "org.apache.kafka.connect.mirror.IdentityReplicationPolicy",
+    "refresh.topics.enabled": "true",
+    "refresh.topics.interval.seconds": "60",
+
+    "source.cluster.security.protocol": "SASL_SSL",
+    "source.cluster.sasl.mechanism": "SCRAM-SHA-512",
+    "source.cluster.sasl.jaas.config": "org.apache.kafka.common.security.scram.ScramLoginModule required username=\"analytics\" password=\"analytics123!\";",
+    "source.cluster.ssl.truststore.location": "/opt/kafka/config/truststore.jks",
+    "source.cluster.ssl.truststore.password": "changeit"
+  }
+}

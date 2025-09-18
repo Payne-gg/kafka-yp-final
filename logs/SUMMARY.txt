@@ -1,0 +1,10 @@
+Сбор артефактов проверки
+- connectors.json: список коннекторов Kafka Connect
+- mm2_status.json: статус MirrorMaker2 (primary -> secondary)
+- filesink_status.json: статус FileStreamSink (allowed-products -> файл)
+- zookeeper.log, kafka-secondary.log, kafka-connect.log, prometheus.log, grafana.log: последние 400 строк логов контейнеров
+- secondary_topics.txt: список топиков во втором кластере
+- filter_local.log: лог потокового фильтра запрещённых товаров
+- bridge_client.log: лог бриджа client-requests (primary -> secondary)
+- recommender.log: лог аналитического сервиса (recommendations в secondary)
+- allowed-products.out: выгрузка данных из FileStreamSink

@@ -6,9 +6,7 @@ __pycache__/
 .idea/
 .vscode/
 .DS_Store
-*.log
 /data/*.out
-/data/*.log
 /data/*.tmp
 /tmp/
 

@@ -1,0 +1,31 @@
+{
+  "annotations": {"list": []},
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Messages In Per Sec (by topic)",
+      "targets": [{
+        "expr": "kafka_broker_topic_MessagesIn_per_sec",
+        "legendFormat": "{{topic}}"
+      }]
+    },
+    {
+      "type": "graph",
+      "title": "Requests Per Sec",
+      "targets": [{
+        "expr": "kafka_network_requests_per_sec",
+        "legendFormat": "{{request}}"
+      }]
+    },
+    {
+      "type": "graph",
+      "title": "Connect Task Status",
+      "targets": [{
+        "expr": "kafka_connect_task_status",
+        "legendFormat": "{{connector}}-{{task}}"
+      }]
+    }
+  ],
+  "schemaVersion": 36,
+  "title": "Kafka Basic"
+}

@@ -22,7 +22,6 @@ app = faust.App(
         username=SASL_USER,
         password=SASL_PASS,
         mechanism="SCRAM-SHA-512",
-        security_protocol="SASL_SSL",
         ssl_context=ssl_ctx,
     ),
 )

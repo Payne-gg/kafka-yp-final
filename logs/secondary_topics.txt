@@ -1,0 +1,10 @@
+__consumer_offsets
+_connect-configs
+_connect-offsets
+_connect-status
+allowed-products
+banned-products
+blocked-products
+client-requests
+recommendations
+shop-products
