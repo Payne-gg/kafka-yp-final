@@ -4,7 +4,7 @@
 
 1) Python окружение
 ```
-cd /home/username/market-platform
+cd /home/bpp/market-platform
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -14,52 +14,72 @@ pip install -r requirements.txt
 ```
 KAFKA_BOOTSTRAP_SERVERS="rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091" \
 KAFKA_SASL_USERNAME=shop-producer KAFKA_SASL_PASSWORD=shop123! \
-KAFKA_SSL_CA_LOCATION=/home/username/market-platform/kafka/certs/CA.pem \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
 python apps/shop/producer.py data/products.jsonl
 ```
 
 3) Клиентские события
 ```
 KAFKA_BOOTSTRAP_SERVERS=... KAFKA_SASL_USERNAME=client-producer KAFKA_SASL_PASSWORD=client123! \
-KAFKA_SSL_CA_LOCATION=/home/username/market-platform/kafka/certs/CA.pem \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
 python apps/client/cli.py search --name "Смартфон" --user-id user_001
 python apps/client/cli.py recommend --user-id user_001 --limit 3
 ```
 
-4) Потоковый фильтр запрещённых (читает из primary, пишет в оба кластера)
+4) Потоковый фильтр запрещённых (Kafka → Kafka, бан-лист в топике)
 ```
-BANLIST_PATH=/home/username/market-platform/data/banlist.txt \
-KAFKA_BOOTSTRAP_SERVERS=... KAFKA_SASL_USERNAME=stream-processor KAFKA_SASL_PASSWORD=stream123! \
-KAFKA_SSL_CA_LOCATION=/home/username/market-platform/kafka/certs/CA.pem \
+KAFKA_BOOTSTRAP_SERVERS="rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091" \
+KAFKA_SASL_USERNAME=stream-processor KAFKA_SASL_PASSWORD=stream123! \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
 KAFKA_BOOTSTRAP_SERVERS_SECONDARY=localhost:29092 \
-nohup python apps/streaming/filter_local.py > data/filter_local.log 2>&1 &
+nohup python apps/streaming/filter_kafka.py > data/filter_kafka.log 2>&1 & echo $! > data/filter_kafka.pid
 ```
 
-5) MirrorMaker2 и FileSink уже подняты docker-compose (второй кластер). Разрешённые товары пишутся в файл:
+5) Kafka Connect FileSink (второй кластер). Разрешённые товары пишутся в файл (StringConverter):
 ```
-tail -n 5 /home/username/market-platform/data/allowed-products.out
+tail -n 5 /home/bpp/market-platform/data/allowed-products.out
+```
+Пример создания коннектора через REST:
+```
+curl -sS -X POST -H 'Content-Type: application/json' \
+  --data '{
+    "name":"allowed-products-file-sink",
+    "config":{
+      "connector.class":"org.apache.kafka.connect.file.FileStreamSinkConnector",
+      "tasks.max":"1",
+      "topics":"allowed-products",
+      "file":"/data/allowed-products.out",
+      "value.converter":"org.apache.kafka.connect.storage.StringConverter",
+      "key.converter":"org.apache.kafka.connect.storage.StringConverter"
+    }}' \
+  http://localhost:8083/connectors
 ```
 
 6) Аналитика (второй кластер):
 ```
-nohup python apps/analytics/recommender.py > data/recommender.log 2>&1 &
+nohup python apps/analytics/recommender.py > data/recommender.log 2>&1 & echo $! > data/recommender.pid
 ```
 
 ## Мониторинг
 - Prometheus и Grafana запущены в Docker.
 - Grafana: http://vm-ip-address:3000 (admin / admin)
 - Источник Prometheus — подхватывается автоматически. Дашборд: Kafka Basic.
+- Метрики: kafka_broker_topic_messages_in_per_sec, kafka_network_requests_per_sec (через JMX Exporter)
 - Alertmanager: http://vm-ip-address:9093 (для просмотра активных алертов)
 
+## Schema Registry
+- Адрес: http://localhost:8081
+- Сейчас для FileSink используется StringConverter (чистый JSON). При переходе на Avro/JSON Schema потребуется Registry.
+
 ## Логи и артефакты
-- Все собраны в `/home/bpp/market-platform/logs/` с кратким описанием в `SUMMARY.txt`.
+- Хвосты и статусы сохраняются в `/home/bpp/market-platform/logs/`.
 
 ## Тестовые настройки (primary Kafka, TLS/SASL)
 - Брокеры:
   - rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091
   - rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091
   - rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091
-- CA: `/home/username/market-platform/kafka/certs/CA.pem`
+- CA: `/home/bpp/market-platform/kafka/certs/CA.pem`
 - Механизм: SASL SCRAM-SHA-512
 
 ### Пользователи (для теста)
@@ -90,29 +110,30 @@ nohup python apps/analytics/recommender.py > data/recommender.log 2>&1 &
 ## Второй кластер (docker)
 - Bootstrap: `localhost:29092` (PLAINTEXT)
 - Kafka Connect REST: `http://localhost:8083`
-- FileStreamSink: пишет `allowed-products` → `/home/username/market-platform/data/allowed-products.out`
+- FileStreamSink: пишет `allowed-products` → `/home/bpp/market-platform/data/allowed-products.out`
 - MM2: источник primary (TLS/SASL), приёмник secondary (PLAINTEXT)
 
 ## Примеры CLI и проверки
 
-### Бан‑лист (локальный файл)
+### Бан‑лист (Kafka, compact topic)
 ```
-# добавить в бан
-python apps/streaming/banlist_cli.py ban 12345
-# убрать из бана
-python apps/streaming/banlist_cli.py unban 12345
-# показать текущий список
-python apps/streaming/banlist_cli.py list
+# добавить в бан (ключ=product_id, значение="1")
+KAFKA_BOOTSTRAP_SERVERS=... KAFKA_SASL_USERNAME=stream-processor KAFKA_SASL_PASSWORD=stream123! \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
+python apps/streaming/banlist_kafka_cli.py ban 12345
+# убрать из бана (tombstone)
+KAFKA_BOOTSTRAP_SERVERS=... KAFKA_SASL_USERNAME=stream-processor KAFKA_SASL_PASSWORD=stream123! \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
+python apps/streaming/banlist_kafka_cli.py unban 12345
 ```
 
 ### Потоковый фильтр (primary TLS/SASL -> produce в оба кластера)
 ```
-BANLIST_PATH=/home/username/market-platform/data/banlist.txt \
 KAFKA_BOOTSTRAP_SERVERS="rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091" \
 KAFKA_SASL_USERNAME=stream-processor KAFKA_SASL_PASSWORD=stream123! \
-KAFKA_SSL_CA_LOCATION=/home/username/market-platform/kafka/certs/CA.pem \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
 KAFKA_BOOTSTRAP_SERVERS_SECONDARY=localhost:29092 \
-nohup python apps/streaming/filter_local.py > data/filter_local.log 2>&1 & echo $! > data/filter_local.pid
+nohup python apps/streaming/filter_kafka.py > data/filter_kafka.log 2>&1 & echo $! > data/filter_kafka.pid
 ```
 
 ### Мост client-requests (primary -> secondary)
@@ -154,12 +175,12 @@ sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
   --topic recommendations --from-beginning --max-messages 5
 
 # файл FileSink
-tail -n 20 /home/username/market-platform/data/allowed-products.out
+tail -n 20 /home/bpp/market-platform/data/allowed-products.out
 ```
 
 ### Остановка фоновых процессов
 ```
-kill $(cat data/filter_local.pid) 2>/dev/null || true
+kill $(cat data/filter_kafka.pid) 2>/dev/null || true
 kill $(cat data/bridge_client.pid) 2>/dev/null || true
 kill $(cat data/recommender.pid) 2>/dev/null || true
 ```

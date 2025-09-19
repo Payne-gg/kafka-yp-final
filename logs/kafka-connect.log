@@ -1,51 +1,200 @@
-== kafka-connect ==
-[2025-09-18 13:56:58,610] INFO 172.18.0.4 - - [18/Sep/2025:13:56:58 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:03,688] INFO 172.18.0.4 - - [18/Sep/2025:13:57:03 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:08,763] INFO 172.18.0.4 - - [18/Sep/2025:13:57:08 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 4 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:13,844] INFO 172.18.0.4 - - [18/Sep/2025:13:57:13 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:18,911] INFO 172.18.0.4 - - [18/Sep/2025:13:57:18 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:23,974] INFO 172.18.0.4 - - [18/Sep/2025:13:57:23 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:29,055] INFO 172.18.0.4 - - [18/Sep/2025:13:57:29 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:34,121] INFO 172.18.0.4 - - [18/Sep/2025:13:57:34 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:39,201] INFO 172.18.0.4 - - [18/Sep/2025:13:57:39 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:44,298] INFO 172.18.0.4 - - [18/Sep/2025:13:57:44 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 4 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:49,379] INFO 172.18.0.4 - - [18/Sep/2025:13:57:49 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:54,443] INFO 172.18.0.4 - - [18/Sep/2025:13:57:54 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:57:58,032] INFO refreshing topics took 6 ms (org.apache.kafka.connect.mirror.Scheduler)
-[2025-09-18 13:57:59,507] INFO 172.18.0.4 - - [18/Sep/2025:13:57:59 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:04,579] INFO 172.18.0.4 - - [18/Sep/2025:13:58:04 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:09,647] INFO 172.18.0.4 - - [18/Sep/2025:13:58:09 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:14,730] INFO 172.18.0.4 - - [18/Sep/2025:13:58:14 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 4 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:19,794] INFO 172.18.0.4 - - [18/Sep/2025:13:58:19 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:24,857] INFO 172.18.0.4 - - [18/Sep/2025:13:58:24 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:29,930] INFO 172.18.0.4 - - [18/Sep/2025:13:58:29 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:34,996] INFO 172.18.0.4 - - [18/Sep/2025:13:58:34 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:40,060] INFO 172.18.0.4 - - [18/Sep/2025:13:58:40 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:40,205] INFO 172.18.0.1 - - [18/Sep/2025:13:58:40 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/8.5.0" 4 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:40,272] INFO 172.18.0.1 - - [18/Sep/2025:13:58:40 +0000] "GET /connectors/mm2-primary-to-secondary/status HTTP/1.1" 200 174 "-" "curl/8.5.0" 56 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:40,295] INFO 172.18.0.1 - - [18/Sep/2025:13:58:40 +0000] "GET /connectors/allowed-products-file-sink/status HTTP/1.1" 200 174 "-" "curl/8.5.0" 6 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:45,129] INFO 172.18.0.4 - - [18/Sep/2025:13:58:45 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:50,208] INFO 172.18.0.4 - - [18/Sep/2025:13:58:50 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:55,296] INFO 172.18.0.4 - - [18/Sep/2025:13:58:55 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:58:58,032] INFO refreshing topics took 6 ms (org.apache.kafka.connect.mirror.Scheduler)
-[2025-09-18 13:59:00,363] INFO 172.18.0.4 - - [18/Sep/2025:13:59:00 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:05,449] INFO 172.18.0.4 - - [18/Sep/2025:13:59:05 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:10,518] INFO 172.18.0.4 - - [18/Sep/2025:13:59:10 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:15,599] INFO 172.18.0.4 - - [18/Sep/2025:13:59:15 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:20,662] INFO 172.18.0.4 - - [18/Sep/2025:13:59:20 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:25,728] INFO 172.18.0.4 - - [18/Sep/2025:13:59:25 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 3 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:30,791] INFO 172.18.0.4 - - [18/Sep/2025:13:59:30 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:35,856] INFO 172.18.0.4 - - [18/Sep/2025:13:59:35 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:40,918] INFO 172.18.0.4 - - [18/Sep/2025:13:59:40 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:45,981] INFO 172.18.0.4 - - [18/Sep/2025:13:59:45 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:51,065] INFO 172.18.0.4 - - [18/Sep/2025:13:59:51 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:52,508] INFO [Producer clientId=connect-cluster-offsets] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:52,893] INFO [Consumer clientId=connect-cluster-offsets, groupId=connect-cluster] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:53,257] INFO [Producer clientId=connect-cluster-statuses] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:53,283] INFO [Worker clientId=connect-1, groupId=connect-cluster] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:53,394] INFO [Consumer clientId=connect-cluster-statuses, groupId=connect-cluster] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:53,401] INFO [Producer clientId=connect-cluster-configs] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:53,575] INFO [Consumer clientId=connect-cluster-configs, groupId=connect-cluster] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:56,134] INFO 172.18.0.4 - - [18/Sep/2025:13:59:56 +0000] "GET /connectors HTTP/1.1" 200 57 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
-[2025-09-18 13:59:56,710] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
-[2025-09-18 13:59:56,736] INFO [Producer clientId=connector-producer-mm2-primary-to-secondary-0] Node -1 disconnected. (org.apache.kafka.clients.NetworkClient)
+	topics.regex = 
+	transforms = []
+	value.converter = class org.apache.kafka.connect.storage.StringConverter
+ (org.apache.kafka.connect.runtime.ConnectorConfig$EnrichedConnectorConfig)
+[2025-09-19 08:13:49,064] INFO ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [kafka-secondary:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = connector-consumer-allowed-products-file-sink-0
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = connect-allowed-products-file-sink
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+ (org.apache.kafka.clients.consumer.ConsumerConfig)
+[2025-09-19 08:13:49,071] INFO These configurations '[metrics.context.connect.kafka.cluster.id, metrics.context.connect.group.id]' were supplied but are not used yet. (org.apache.kafka.clients.consumer.ConsumerConfig)
+[2025-09-19 08:13:49,071] INFO Kafka version: 7.6.1-ccs (org.apache.kafka.common.utils.AppInfoParser)
+[2025-09-19 08:13:49,071] INFO Kafka commitId: 11e81ad2a49db00b1d2b8c731409cd09e563de67 (org.apache.kafka.common.utils.AppInfoParser)
+[2025-09-19 08:13:49,071] INFO Kafka startTimeMs: 1758269629071 (org.apache.kafka.common.utils.AppInfoParser)
+[2025-09-19 08:13:49,072] INFO [Worker clientId=connect-1, groupId=connect-cluster] Finished starting connectors and tasks (org.apache.kafka.connect.runtime.distributed.DistributedHerder)
+[2025-09-19 08:13:49,073] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Subscribed to topic(s): allowed-products (org.apache.kafka.clients.consumer.KafkaConsumer)
+[2025-09-19 08:13:49,073] INFO AbstractConfig values: 
+	file = /data/allowed-products.out
+ (org.apache.kafka.common.config.AbstractConfig)
+[2025-09-19 08:13:49,074] INFO WorkerSinkTask{id=allowed-products-file-sink-0} Sink task finished initialization and start (org.apache.kafka.connect.runtime.WorkerSinkTask)
+[2025-09-19 08:13:49,074] INFO WorkerSinkTask{id=allowed-products-file-sink-0} Executing sink task (org.apache.kafka.connect.runtime.WorkerSinkTask)
+[2025-09-19 08:13:49,079] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Cluster ID: kObz5B5ZQu-xqAwZjS60HQ (org.apache.kafka.clients.Metadata)
+[2025-09-19 08:13:49,080] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Discovered group coordinator kafka-secondary:9092 (id: 2147483646 rack: null) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:49,081] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] (Re-)joining group (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:49,085] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Request joining group due to: need to re-join with the given member-id: connector-consumer-allowed-products-file-sink-0-5992128f-6c6b-4340-8eef-75855cc541de (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:49,086] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:49,086] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] (Re-)joining group (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:50,558] INFO 172.18.0.5 - - [19/Sep/2025:08:13:50 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:13:51,533] INFO 172.18.0.1 - - [19/Sep/2025:08:13:51 +0000] "GET /connectors/allowed-products-file-sink/status HTTP/1.1" 200 174 "-" "curl/8.5.0" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:13:52,089] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Successfully joined group with generation Generation{generationId=4, memberId='connector-consumer-allowed-products-file-sink-0-5992128f-6c6b-4340-8eef-75855cc541de', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,089] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Finished assignment for group at generation 4: {connector-consumer-allowed-products-file-sink-0-5992128f-6c6b-4340-8eef-75855cc541de=Assignment(partitions=[allowed-products-0, allowed-products-1, allowed-products-2])} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,111] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Successfully synced group in generation Generation{generationId=4, memberId='connector-consumer-allowed-products-file-sink-0-5992128f-6c6b-4340-8eef-75855cc541de', protocol='range'} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,111] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Notifying assignor about the new Assignment(partitions=[allowed-products-0, allowed-products-1, allowed-products-2]) (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,111] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Adding newly assigned partitions: allowed-products-0, allowed-products-1, allowed-products-2 (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,113] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Setting offset for partition allowed-products-2 to the committed offset FetchPosition{offset=18, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-secondary:9092 (id: 1 rack: null)], epoch=0}} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,113] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Setting offset for partition allowed-products-1 to the committed offset FetchPosition{offset=17, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-secondary:9092 (id: 1 rack: null)], epoch=0}} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:52,113] INFO [Consumer clientId=connector-consumer-allowed-products-file-sink-0, groupId=connect-allowed-products-file-sink] Setting offset for partition allowed-products-0 to the committed offset FetchPosition{offset=14, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-secondary:9092 (id: 1 rack: null)], epoch=0}} (org.apache.kafka.clients.consumer.internals.ConsumerCoordinator)
+[2025-09-19 08:13:55,624] INFO 172.18.0.5 - - [19/Sep/2025:08:13:55 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 0 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:00,745] INFO 172.18.0.5 - - [19/Sep/2025:08:14:00 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:06,047] INFO 172.18.0.5 - - [19/Sep/2025:08:14:06 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:11,247] INFO 172.18.0.5 - - [19/Sep/2025:08:14:11 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:16,355] INFO 172.18.0.5 - - [19/Sep/2025:08:14:16 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:21,432] INFO 172.18.0.5 - - [19/Sep/2025:08:14:21 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:26,520] INFO 172.18.0.5 - - [19/Sep/2025:08:14:26 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:31,602] INFO 172.18.0.5 - - [19/Sep/2025:08:14:31 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:36,688] INFO 172.18.0.5 - - [19/Sep/2025:08:14:36 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:41,772] INFO 172.18.0.5 - - [19/Sep/2025:08:14:41 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:46,839] INFO 172.18.0.5 - - [19/Sep/2025:08:14:46 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:51,922] INFO 172.18.0.5 - - [19/Sep/2025:08:14:51 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:14:56,990] INFO 172.18.0.5 - - [19/Sep/2025:08:14:56 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:02,071] INFO 172.18.0.5 - - [19/Sep/2025:08:15:02 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:07,159] INFO 172.18.0.5 - - [19/Sep/2025:08:15:07 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:12,229] INFO 172.18.0.5 - - [19/Sep/2025:08:15:12 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:17,315] INFO 172.18.0.5 - - [19/Sep/2025:08:15:17 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:22,381] INFO 172.18.0.5 - - [19/Sep/2025:08:15:22 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:27,456] INFO 172.18.0.5 - - [19/Sep/2025:08:15:27 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:32,539] INFO 172.18.0.5 - - [19/Sep/2025:08:15:32 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:37,624] INFO 172.18.0.5 - - [19/Sep/2025:08:15:37 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:42,707] INFO 172.18.0.5 - - [19/Sep/2025:08:15:42 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:47,792] INFO 172.18.0.5 - - [19/Sep/2025:08:15:47 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:52,858] INFO 172.18.0.5 - - [19/Sep/2025:08:15:52 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:15:57,944] INFO 172.18.0.5 - - [19/Sep/2025:08:15:57 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:03,036] INFO 172.18.0.5 - - [19/Sep/2025:08:16:03 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:08,135] INFO 172.18.0.5 - - [19/Sep/2025:08:16:08 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:13,223] INFO 172.18.0.5 - - [19/Sep/2025:08:16:13 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:18,309] INFO 172.18.0.5 - - [19/Sep/2025:08:16:18 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:23,393] INFO 172.18.0.5 - - [19/Sep/2025:08:16:23 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:28,477] INFO 172.18.0.5 - - [19/Sep/2025:08:16:28 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:33,542] INFO 172.18.0.5 - - [19/Sep/2025:08:16:33 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:38,610] INFO 172.18.0.5 - - [19/Sep/2025:08:16:38 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:43,696] INFO 172.18.0.5 - - [19/Sep/2025:08:16:43 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:48,764] INFO 172.18.0.5 - - [19/Sep/2025:08:16:48 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:53,831] INFO 172.18.0.5 - - [19/Sep/2025:08:16:53 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:16:58,897] INFO 172.18.0.5 - - [19/Sep/2025:08:16:58 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:03,969] INFO 172.18.0.5 - - [19/Sep/2025:08:17:03 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:09,036] INFO 172.18.0.5 - - [19/Sep/2025:08:17:09 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:14,108] INFO 172.18.0.5 - - [19/Sep/2025:08:17:14 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:19,196] INFO 172.18.0.5 - - [19/Sep/2025:08:17:19 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:24,262] INFO 172.18.0.5 - - [19/Sep/2025:08:17:24 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 0 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:29,405] INFO 172.18.0.5 - - [19/Sep/2025:08:17:29 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:34,657] INFO 172.18.0.5 - - [19/Sep/2025:08:17:34 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:39,724] INFO 172.18.0.5 - - [19/Sep/2025:08:17:39 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:44,806] INFO 172.18.0.5 - - [19/Sep/2025:08:17:44 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:49,874] INFO 172.18.0.5 - - [19/Sep/2025:08:17:49 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:17:54,959] INFO 172.18.0.5 - - [19/Sep/2025:08:17:54 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:00,044] INFO 172.18.0.5 - - [19/Sep/2025:08:18:00 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:05,128] INFO 172.18.0.5 - - [19/Sep/2025:08:18:05 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:10,193] INFO 172.18.0.5 - - [19/Sep/2025:08:18:10 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:15,278] INFO 172.18.0.5 - - [19/Sep/2025:08:18:15 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:20,346] INFO 172.18.0.5 - - [19/Sep/2025:08:18:20 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:25,430] INFO 172.18.0.5 - - [19/Sep/2025:08:18:25 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:30,525] INFO 172.18.0.5 - - [19/Sep/2025:08:18:30 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:35,610] INFO 172.18.0.5 - - [19/Sep/2025:08:18:35 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:40,697] INFO 172.18.0.5 - - [19/Sep/2025:08:18:40 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:45,769] INFO 172.18.0.5 - - [19/Sep/2025:08:18:45 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:50,850] INFO 172.18.0.5 - - [19/Sep/2025:08:18:50 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:18:55,917] INFO 172.18.0.5 - - [19/Sep/2025:08:18:55 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:00,983] INFO 172.18.0.5 - - [19/Sep/2025:08:19:00 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 0 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:06,058] INFO 172.18.0.5 - - [19/Sep/2025:08:19:06 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:11,127] INFO 172.18.0.5 - - [19/Sep/2025:08:19:11 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:16,193] INFO 172.18.0.5 - - [19/Sep/2025:08:19:16 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:21,291] INFO 172.18.0.5 - - [19/Sep/2025:08:19:21 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:26,359] INFO 172.18.0.5 - - [19/Sep/2025:08:19:26 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:26,863] INFO [AdminClient clientId=connect-cluster-shared-admin] Node 1 disconnected. (org.apache.kafka.clients.NetworkClient)
+[2025-09-19 08:19:31,471] INFO 172.18.0.5 - - [19/Sep/2025:08:19:31 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:36,559] INFO 172.18.0.5 - - [19/Sep/2025:08:19:36 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:41,689] INFO 172.18.0.5 - - [19/Sep/2025:08:19:41 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 2 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:46,768] INFO 172.18.0.5 - - [19/Sep/2025:08:19:46 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:51,833] INFO 172.18.0.5 - - [19/Sep/2025:08:19:51 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:19:56,919] INFO 172.18.0.5 - - [19/Sep/2025:08:19:56 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:20:01,993] INFO 172.18.0.5 - - [19/Sep/2025:08:20:01 +0000] "GET /connectors HTTP/1.1" 200 30 "-" "curl/7.61.1" 1 (org.apache.kafka.connect.runtime.rest.RestServer)
+[2025-09-19 08:20:05,899] INFO 172.18.0.1 - - [19/Sep/2025:08:20:05 +0000] "GET /connectors/allowed-products-file-sink/status HTTP/1.1" 200 174 "-" "curl/8.5.0" 1 (org.apache.kafka.connect.runtime.rest.RestServer)

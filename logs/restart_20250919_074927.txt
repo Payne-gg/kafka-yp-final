@@ -1,0 +1,4 @@
+[stop] killing background processes
+killed filter_local pid=69841
+killed recommender pid=183074
+killed bridge_client pid=69843

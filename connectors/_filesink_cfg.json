@@ -1,0 +1,1 @@
+{\n  "connector.class": "org.apache.kafka.connect.file.FileStreamSinkConnector",\n  "tasks.max": "1",\n  "topics": "allowed-products",\n  "file": "/data/allowed-products.out",\n  "value.converter": "org.apache.kafka.connect.storage.StringConverter",\n  "key.converter": "org.apache.kafka.connect.storage.StringConverter"\n}\n

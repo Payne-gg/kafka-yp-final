@@ -1,0 +1,9 @@
+[ 2025-09-18T15:04:46+00:00 ] Stopping background processes
+killed filter_local (pid 69841)
+killed recommender (pid 69842)
+killed bridge_client (pid 69843)
+faust pidfile missing or empty
+[ 2025-09-18T15:04:49+00:00 ] Stopping docker compose stack
+[ 2025-09-18T15:04:57+00:00 ] Remaining containers (kafka-related):
+none
+[ 2025-09-18T15:04:57+00:00 ] Done
