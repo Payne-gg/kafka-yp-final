@@ -10,6 +10,11 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+Перед запуском приложений дождитесь готовности docker-инфры (secondary Kafka и Kafka Connect):
+```
+/home/bpp/market-platform/infra/docker/wait_ready.sh
+```
+
 2) Отправка данных магазинов (primary Kafka с TLS/SASL)
 ```
 KAFKA_BOOTSTRAP_SERVERS="rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091" \
@@ -140,7 +145,7 @@ nohup python apps/streaming/filter_kafka.py > data/filter_kafka.log 2>&1 & echo 
 ```
 KAFKA_BOOTSTRAP_SERVERS="rc1b-5d80h8dbirp50mgv.mdb.yandexcloud.net:9091,rc1b-9k0r6b6caspcjthd.mdb.yandexcloud.net:9091,rc1b-k6jgp7986hdc0e2c.mdb.yandexcloud.net:9091" \
 KAFKA_SASL_USERNAME=client-consumer KAFKA_SASL_PASSWORD=consumer123! \
-KAFKA_SSL_CA_LOCATION=/home/username/market-platform/kafka/certs/CA.pem \
+KAFKA_SSL_CA_LOCATION=/home/bpp/market-platform/kafka/certs/CA.pem \
 KAFKA_BOOTSTRAP_SERVERS_SECONDARY=localhost:29092 \
 nohup python apps/streaming/bridge_client_requests.py > data/bridge_client.log 2>&1 & echo $! > data/bridge_client.pid
 ```
@@ -164,6 +169,11 @@ sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
   kafka-console-consumer --bootstrap-server kafka-secondary:9092 \
   --topic blocked-products --from-beginning --max-messages 5
 
+# dlq-filter (ошибки парсинга/фильтра)
+sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
+  kafka-console-consumer --bootstrap-server kafka-secondary:9092 \
+  --topic dlq-filter --from-beginning --max-messages 5
+
 # client-requests
 sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
   kafka-console-consumer --bootstrap-server kafka-secondary:9092 \
@@ -173,6 +183,11 @@ sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
 sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
   kafka-console-consumer --bootstrap-server kafka-secondary:9092 \
   --topic recommendations --from-beginning --max-messages 5
+
+# dlq-analytics (ошибки аналитики)
+sudo docker exec -e KAFKA_OPTS="" kafka-secondary \
+  kafka-console-consumer --bootstrap-server kafka-secondary:9092 \
+  --topic dlq-analytics --from-beginning --max-messages 5
 
 # файл FileSink
 tail -n 20 /home/bpp/market-platform/data/allowed-products.out

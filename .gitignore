@@ -10,3 +10,4 @@ __pycache__/
 /tmp/
 # Kafka Connect generated files
 /connectors/*.status
+project_structure.txt

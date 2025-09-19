@@ -1,17 +1,6 @@
 {"product_id":"34567","name":"Смартфон QWE","description":"6.5\" дисплей, 128GB, NFC.","price":{"amount":29999.00,"currency":"RUB"},"category":"Смартфоны","brand":"QWE","stock":{"available":50,"reserved":10},"sku":"QWE-34567","tags":["смартфон","телефон"],"images":[{"url":"https://example.com/images/product3.jpg","alt":"Смартфон QWE"}],"specifications":{"ram":"6GB","storage":"128GB"},"created_at":"2023-09-10T12:00:00Z","updated_at":"2023-09-20T15:30:00Z","index":"products","store_id":"store_002"}
 {"product_id":"23456","name":"Беспроводные наушники ABC","description":"Шумоподавление, до 30 часов работы.","price":{"amount":7999.00,"currency":"RUB"},"category":"Аудио","brand":"ABC","stock":{"available":80,"reserved":5},"sku":"ABC-23456","tags":["наушники","аудио"],"images":[{"url":"https://example.com/images/product2.jpg","alt":"Наушники ABC"}],"specifications":{"weight":"200g","battery_life":"30 hours"},"created_at":"2023-11-01T12:00:00Z","updated_at":"2023-11-05T15:30:00Z","index":"products","store_id":"store_001"}
-[B@6afe192
-[B@355cf06f
-[B@35f4724d
-[B@3672b8ff
-[B@2e6cb8d6
-[B@381cd14c
-[B@5bd87e57
-[B@2357d5fc
 {"product_id":"23456","name":"Беспроводные наушники ABC","description":"Шумоподавление, до 30 часов работы.","price":{"amount":7999.00,"currency":"RUB"},"category":"Аудио","brand":"ABC","stock":{"available":80,"reserved":5},"sku":"ABC-23456","tags":["наушники","аудио"],"images":[{"url":"https://example.com/images/product2.jpg","alt":"Наушники ABC"}],"specifications":{"weight":"200g","battery_life":"30 hours"},"created_at":"2023-11-01T12:00:00Z","updated_at":"2023-11-05T15:30:00Z","index":"products","store_id":"store_001"}
 {"product_id":"34567","name":"Смартфон QWE","description":"6.5\" дисплей, 128GB, NFC.","price":{"amount":29999.00,"currency":"RUB"},"category":"Смартфоны","brand":"QWE","stock":{"available":50,"reserved":10},"sku":"QWE-34567","tags":["смартфон","телефон"],"images":[{"url":"https://example.com/images/product3.jpg","alt":"Смартфон QWE"}],"specifications":{"ram":"6GB","storage":"128GB"},"created_at":"2023-09-10T12:00:00Z","updated_at":"2023-09-20T15:30:00Z","index":"products","store_id":"store_002"}
-[B@11be1f5f
-[B@c225fba
 {"product_id":"34567","name":"Смартфон QWE","description":"6.5\" дисплей, 128GB, NFC.","price":{"amount":29999.00,"currency":"RUB"},"category":"Смартфоны","brand":"QWE","stock":{"available":50,"reserved":10},"sku":"QWE-34567","tags":["смартфон","телефон"],"images":[{"url":"https://example.com/images/product3.jpg","alt":"Смартфон QWE"}],"specifications":{"ram":"6GB","storage":"128GB"},"created_at":"2023-09-10T12:00:00Z","updated_at":"2023-09-20T15:30:00Z","index":"products","store_id":"store_002"}
-[B@61ff312b
-[B@be8af29
+

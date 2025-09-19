@@ -1,7 +1,7 @@
 NAMES             STATUS                 PORTS
-grafana           Up 2 hours             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
-prometheus        Up 2 hours             0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
-kafka-connect     Up 2 hours (healthy)   0.0.0.0:8083->8083/tcp, [::]:8083->8083/tcp, 0.0.0.0:9405->9405/tcp, [::]:9405->9405/tcp, 9092/tcp
-schema-registry   Up 2 hours             0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
-kafka-secondary   Up 2 hours             0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp, 0.0.0.0:9404->9404/tcp, [::]:9404->9404/tcp, 0.0.0.0:29092->29092/tcp, [::]:29092->29092/tcp
-zookeeper         Up 2 hours             2888/tcp, 3888/tcp, 0.0.0.0:22181->2181/tcp, [::]:22181->2181/tcp
+grafana           Up 4 hours             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+prometheus        Up 4 hours             0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+kafka-connect     Up 4 hours (healthy)   0.0.0.0:8083->8083/tcp, [::]:8083->8083/tcp, 0.0.0.0:9405->9405/tcp, [::]:9405->9405/tcp, 9092/tcp
+schema-registry   Up 4 hours             0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
+kafka-secondary   Up 4 hours             0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp, 0.0.0.0:9404->9404/tcp, [::]:9404->9404/tcp, 0.0.0.0:29092->29092/tcp, [::]:29092->29092/tcp
+zookeeper         Up 4 hours             2888/tcp, 3888/tcp, 0.0.0.0:22181->2181/tcp, [::]:22181->2181/tcp
